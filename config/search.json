@@ -1,0 +1,8 @@
+{
+  "package": "system.search",
+  "nodes": {},
+  "aliases": {
+    "process": "search_plugin",
+    "view": "search_view"
+  }
+}

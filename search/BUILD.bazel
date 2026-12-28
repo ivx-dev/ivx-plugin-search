@@ -1,0 +1,50 @@
+load("@rules_cc//cc:defs.bzl", "cc_library", "cc_test")
+
+COPTS = ["-std=c++20", "-Wall", "-Wextra", "-Wno-missing-field-initializers"]
+
+# What the plugin does: plain C++, no Theia, no Qt, and no network of its own.
+cc_library(
+    name = "search",
+    copts = COPTS,
+    srcs = ["Cse.cpp", "Ranked.cpp", "Search.cpp"],
+    hdrs = ["Cse.h", "Ranked.h", "Search.h"],
+    includes = ["."],
+    visibility = ["//visibility:public"],
+    deps = ["@ivx_hmi//plugins/common:net", "@nlohmann_json//:json"],
+)
+
+cc_library(
+    name = "box",
+    testonly = True,
+    hdrs = ["Box.h"],
+    includes = ["."],
+    visibility = ["//visibility:public"],
+    deps = ["@ivx_hmi//plugins/common:net_server"],
+)
+
+cc_test(
+    name = "cse_test",
+    size = "small",
+    copts = COPTS,
+    srcs = ["cse_test.cpp"],
+    deps = [":search"],
+)
+
+cc_test(
+    name = "ranked_test",
+    size = "small",
+    copts = COPTS,
+    srcs = ["ranked_test.cpp"],
+    deps = [":search"],
+)
+
+# The questions, with the real reader (plugins/common/net/Get.h) and a stand-in of the box on this machine.
+cc_test(
+    name = "ask_test",
+    size = "small",
+    copts = COPTS,
+    srcs = ["ask_test.cpp"],
+    args = ["$(rootpath //:plugin.yaml)"],
+    data = ["//:plugin.yaml"],
+    deps = [":box", ":search"],
+)

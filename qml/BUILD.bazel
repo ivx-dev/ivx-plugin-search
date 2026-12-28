@@ -1,0 +1,8 @@
+load("@ivx_hmi//bazel:qml.bzl", "qml_resources")
+
+qml_resources(
+    name = "resources",
+    srcs = ["qmldir"] + glob(["*.qml"]),
+    prefix = "/qt/qml/Search/View",
+    plugin = "//:plugin.yaml",
+)

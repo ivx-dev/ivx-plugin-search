@@ -1,0 +1,72 @@
+// Nina's web search: a question goes out, and what the web's pages say comes back. After a change: README.md, "The model".
+package system.search
+
+import system.ivx_plugin.*
+
+enum SearchPhase {
+    SEARCH_PHASE_UNKNOWN = 0
+    SEARCH_ASKING = 1               // it is out: asked again with the same query, the answer is what came
+    SEARCH_FOUND = 2
+    SEARCH_FAILED = 3               // nothing found, no answer, or today's searches are used up
+}
+message SearchResult {
+    string title [max_size:204]
+    string content [max_size:604]   // the page's own words on it; may be empty
+    string site [max_size:96]       // whose page it is, without "www."
+    string page [max_size:504]      // its address; empty when it is longer: never half of one
+}
+message SearchResults {
+    SearchPhase phase
+    repeated SearchResult results [max_count:5]
+}
+message SearchAsk { string query [max_size:404] }
+
+// What Nina and the view are told of: whether Google's search box answers (the stamp's link). Never what was asked.
+message SearchState { PluginStamp stamp }
+message SearchNow { }
+
+// The person's, on the screen: Nina Live's own, by her keys.
+message SearchSettings {
+    string lang = "en" [max_size:12]    // the results' language
+    bool safe = false                   // safe search
+    string cx = "" [max_size:96]        // another programmable search engine's id
+}
+message SearchSettingsGet { }
+message SearchSettingsNow {
+    PluginStamp stamp
+    SearchSettings settings
+    repeated string set_back [max_size:32 max_count:16]     // whose stored value an update made invalid
+}
+message SearchSettingsSet { SearchSettings settings }
+message SearchSettingsAnswer {
+    PluginReason reason
+    string wrong [max_size:32]          // with PLUGIN_INVALID: which one
+    SearchSettingsNow now
+}
+
+interface senderReceiver SearchEvents { data SearchState search_state }
+// None of them waits for the network. Web only reads: a search changes nothing in the world.
+interface clientServer SearchControl {
+    operation Now(in request: SearchNow) returns SearchState   // reads
+    operation Web(in request: SearchAsk) returns SearchResults   // reads
+    operation SettingsGet(in request: SearchSettingsGet) returns SearchSettingsNow   // reads
+    operation SettingsSet(in request: SearchSettingsSet) returns SearchSettingsAnswer
+}
+
+node atomic SearchPlugin {
+    tipc type=0xd0495301 instance=30
+    reporting = true
+    ports {
+        server control provides SearchControl
+        sender events  provides SearchEvents
+    }
+}
+
+node atomic SearchView {
+    tipc type=0xd0495302 instance=30
+    reporting = true
+    ports {
+        client   control requires SearchControl
+        receiver events  requires SearchEvents
+    }
+}

@@ -1,0 +1,18 @@
+form: 2   # of nina/, as the specification of her plugins counts them (8.11); an older Nina says that she is too old
+# Nina's web search: one operation of system.search.SearchControl, named by its two messages. It only reads.
+about: statement   # which of her classes it is about: what the web says, each with its source; it allows nothing
+state: {request: SearchNow, reply: SearchState}   # what she reads after Attach and after PluginChanged
+tools:
+  - name: web_search
+    request: SearchAsk
+    reply: SearchResults
+    description: >-
+      Search the web (Google), only when the person asks you to look something up, or asks a question about the world
+      (news, facts, opening hours, prices, people, places) that you cannot answer from what you know, the car or your
+      other reads. Never on a remark, small talk, a feeling or an opinion, and never to add to a conversation that asked
+      for nothing looked up. One clear question, in the person's language or English. Never for the person's own things
+      (their documents, mail, calendar, tasks, photos, files): the web does not have them, and web results are never
+      theirs. The first call sends it (SEARCH_ASKING); call it again with exactly the same query for what was found.
+    fields:
+      query: {required: true, description: "the question, complete (who, what, where, when)"}
+    deadline_ms: 1000

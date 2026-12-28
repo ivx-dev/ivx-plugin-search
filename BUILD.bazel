@@ -1,0 +1,16 @@
+load("@ivx_hmi//bazel:plugin.bzl", "plugin_folder")
+
+exports_files(["config/search.json", "plugin.yaml"])
+
+# search.tar: the folder as it is installed. Without `nina` in it Nina does not take the plugin.
+plugin_folder(
+    name = "search",
+    nina = glob(["nina/**"]),
+    package = "search",
+    plugin = "search",
+    protos = [
+        "//proto/system/search:search.proto",
+        "@ivx_hmi//plugins/common:proto/system/ivx_plugin/ivx_plugin.proto",
+    ],
+    view = "//apps/SearchView/library:SearchView",
+)

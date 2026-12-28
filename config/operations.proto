@@ -1,0 +1,12 @@
+// Made by plugins/generate from system/search/package.art. NO_SIDE_EFFECTS: it only reads.
+syntax = "proto3";
+package system_search;
+
+import "system/search/search.proto";
+
+service SearchControl {
+    rpc Now(SearchNow) returns (SearchState) { option idempotency_level = NO_SIDE_EFFECTS; }
+    rpc Web(SearchAsk) returns (SearchResults) { option idempotency_level = NO_SIDE_EFFECTS; }
+    rpc SettingsGet(SearchSettingsGet) returns (SearchSettingsNow) { option idempotency_level = NO_SIDE_EFFECTS; }
+    rpc SettingsSet(SearchSettingsSet) returns (SearchSettingsAnswer);
+}

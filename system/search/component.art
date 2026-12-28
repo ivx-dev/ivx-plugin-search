@@ -1,0 +1,16 @@
+package system.search
+
+import system.ivx_plugin.*
+
+composition SearchPlugin { prototype SearchPlugin search_plugin }    // a process
+composition SearchView   { prototype SearchView   search_view }      // a library (gen-fc --library)
+
+// Who talks to whom: gives the handlers their peers' addresses (lib/*_netgraph.hh). Not built.
+composition SearchWiring {
+    prototype SearchPlugin process
+    prototype SearchView   view
+    connect view.control to process.control
+}
+
+// What is deployed. The view is not: the process that loads it is another system's.
+cluster Applications { composition SearchPlugin search }

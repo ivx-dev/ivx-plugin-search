@@ -1,0 +1,14 @@
+load("@rules_cc//cc:defs.bzl", "cc_test")
+
+# The process, asked over TIPC as Nina and the view ask it, with a stand-in of Google's box on this machine.
+cc_test(
+    name = "service_test",
+    size = "small",
+    srcs = ["service_test.cc"],
+    args = ["$(rootpath //apps/SearchPlugin/main:search)"],
+    copts = ["-std=c++20", "-Wall", "-Wextra", "-Wno-unused-parameter", "-Wno-missing-field-initializers"],
+    data = ["//apps/SearchPlugin/main:search"],
+    # TIPC's names are the namespace's: nothing outside is met.
+    tags = ["block-network", "resources:tipc:1"],
+    deps = ["//apps/SearchPlugin/lib:search_lib", "//search:box"],
+)
