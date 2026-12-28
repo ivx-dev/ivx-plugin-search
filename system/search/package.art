@@ -5,19 +5,13 @@ import system.ivx_plugin.*
 
 enum SearchPhase {
     SEARCH_PHASE_UNKNOWN = 0
-    SEARCH_ASKING = 1               // it is out: asked again with the same query, the answer is what came
+    SEARCH_ASKING = 1               // it is out: asked again with the same query, the answer is what came (nina/tools.yaml, `again:`)
     SEARCH_FOUND = 2
     SEARCH_FAILED = 3               // nothing found, no answer, or today's searches are used up
 }
-message SearchResult {
-    string title [max_size:204]
-    string content [max_size:604]   // the page's own words on it; may be empty
-    string site [max_size:96]       // whose page it is, without "www."
-    string page [max_size:504]      // its address; empty when it is longer: never half of one
-}
 message SearchResults {
     SearchPhase phase
-    repeated SearchResult results [max_count:5]
+    string text [max_size:8004]     // what her model is given, Nina Live's words (search/Words.h); empty while SEARCH_ASKING
 }
 message SearchAsk { string query [max_size:404] }
 

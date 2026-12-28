@@ -1,0 +1,1023 @@
+[
+ {
+  "name": "its answer, its box's id",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump & you\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-0000000000000000%3Atest",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-0000000000000000%3Atest&q=heat+pump+%26+you&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "the token is kept for an hour",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump & you\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump+%26+you&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   },
+   {
+    "status": "done",
+    "text": "Web results for \"again\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=again&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   },
+   {
+    "status": "done",
+    "text": "Web results for \"nearly\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=nearly&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   },
+   {
+    "status": "done",
+    "text": "Web results for \"later\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0456&cx=partner-pub-8993703457585266%3A4862972284&q=later&safe=off&cse_tok=TOKEN-TWO&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "its error, and a new token after it",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   },
+   {
+    "status": "done",
+    "text": "Web results for \"q\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0456&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-TWO&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "two services merged",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"q\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. One: a longer description (example.org) page: https://example.org/one\n2. Two:  (example.org) page: https://example.org/two\n3. Another three:  (example.org) page: https://www.example.org/three/\n4. Three, in full: three's longer text (example.org) page: https://example.org/three\n5. Four:  (example.org) page: https://example.org/four"
+   }
+  ]
+ },
+ {
+  "name": "a page of results, grouped",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"q\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. p1:  () page: p1\n2. p2:  () page: p2\n3. p3:  () page: p3\n4. a:  () page: a\n5. b:  () page: b"
+   }
+  ]
+ },
+ {
+  "name": "quotes and brackets",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"q \\\"x\\\"\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. \"Quoted\" \\ title: line one (a.example) page: https://a.example/?x=1&y=<2>",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=q+%22x%22&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "the query's letters",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"ă b&c/~ 100% +1 #x\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=%C4%83+b%26c%2F~+100%25+%2B1+%23x&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "in SearXNG's order, 1",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"question 1\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Page 0:  (site0.example) page: https://site0.example/page/0\n2. Page 1:  (site1.example) page: https://www.site1.example/page/1\n3. Page 2:  (site2.example) page: https://site2.example/page/2\n4. Page 3:  (site3.example) page: https://www.site3.example/page/3\n5. Page 4:  (site4.example) page: https://site4.example/page/4"
+   }
+  ]
+ },
+ {
+  "name": "in SearXNG's order, 2",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"question 2\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Page 0:  (site0.example) page: https://www.site0.example/page/0\n2. Page 1:  (site1.example) page: https://www.site1.example/page/1\n3. Page 2:  (site2.example) page: https://www.site2.example/page/2\n4. Page 3:  (site3.example) page: https://www.site3.example/page/3\n5. Page 4:  (site4.example) page: https://www.site4.example/page/4"
+   }
+  ]
+ },
+ {
+  "name": "in SearXNG's order, 3",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"question 3\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Page 0:  (site0.example) page: https://www.site0.example/page/0\n2. Page 1:  (site1.example) page: https://www.site1.example/page/1\n3. Page 2:  (site2.example) page: https://site2.example/page/2\n4. Page 3:  (site3.example) page: https://site3.example/page/3\n5. Page 4:  (site4.example) page: https://www.site4.example/page/4"
+   }
+  ]
+ },
+ {
+  "name": "in SearXNG's order, 4",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"question 4\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Page 0:  (site0.example) page: https://site0.example/page/0\n2. Page 1:  (site1.example) page: https://site1.example/page/1\n3. Page 2:  (site2.example) page: https://site2.example/page/2\n4. Page 3:  (site3.example) page: https://site3.example/page/3\n5. Page 4:  (site4.example) page: https://site4.example/page/4"
+   }
+  ]
+ },
+ {
+  "name": "in SearXNG's order, 5",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"question 5\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Page 0:  (site0.example) page: https://site0.example/page/0\n2. Page 1:  (site1.example) page: https://www.site1.example/page/1\n3. Page 2:  (site2.example) page: https://site2.example/page/2\n4. Page 3:  (site3.example) page: https://www.site3.example/page/3\n5. Page 4:  (site4.example) page: https://www.site4.example/page/4"
+   }
+  ]
+ },
+ {
+  "name": "in SearXNG's order, 6",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"question 6\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Page 0:  (site0.example) page: https://www.site0.example/page/0\n2. Page 1:  (site1.example) page: https://www.site1.example/page/1\n3. Page 2:  (site2.example) page: https://www.site2.example/page/2\n4. Page 3:  (site3.example) page: https://www.site3.example/page/3\n5. Page 4:  (site4.example) page: https://www.site4.example/page/4"
+   }
+  ]
+ },
+ {
+  "name": "in SearXNG's order, 7",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"question 7\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Page 0:  (site0.example) page: https://www.site0.example/page/0\n2. Page 1:  (site1.example) page: https://www.site1.example/page/1\n3. Page 2:  (site2.example) page: https://www.site2.example/page/2\n4. Page 3:  (site3.example) page: https://www.site3.example/page/3\n5. Page 4:  (site4.example) page: https://www.site4.example/page/4"
+   }
+  ]
+ },
+ {
+  "name": "no results",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "no list of results",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "results that are no list",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "results without an address",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "an empty answer",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "a page and no answer",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "a page with a script",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "cut short",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "something after the answer",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. T:  (a.example) page: https://a.example/",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "an error without a message",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. T:  (a.example) page: https://a.example/",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "an error with results",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "an empty question ''",
+  "steps": [
+   {
+    "status": "error",
+    "text": "a question is needed"
+   }
+  ]
+ },
+ {
+  "name": "an empty question '   '",
+  "steps": [
+   {
+    "status": "error",
+    "text": "a question is needed"
+   }
+  ]
+ },
+ {
+  "name": "an empty question '\\n\\t'",
+  "steps": [
+   {
+    "status": "error",
+    "text": "a question is needed"
+   }
+  ]
+ },
+ {
+  "name": "HTTP 400, then well",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   },
+   {
+    "status": "done",
+    "text": "Web results for \"q\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0456&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-TWO&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "HTTP 403, then well",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   },
+   {
+    "status": "done",
+    "text": "Web results for \"q\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0456&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-TWO&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "HTTP 429, then well",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   },
+   {
+    "status": "done",
+    "text": "Web results for \"q\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0456&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-TWO&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "HTTP 500, then well",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   },
+   {
+    "status": "done",
+    "text": "Web results for \"q\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0456&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-TWO&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "HTTP 503, then well",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   },
+   {
+    "status": "done",
+    "text": "Web results for \"q\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0456&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-TWO&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "no answer, then well with the same token",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   },
+   {
+    "status": "done",
+    "text": "Web results for \"q\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "no answer after what is no answer",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   },
+   {
+    "status": "done",
+    "text": "Web results for \"q\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "the script refused, down, without a token, then well",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284"
+    ]
+   },
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284"
+    ]
+   },
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284"
+    ]
+   },
+   {
+    "status": "done",
+    "text": "Web results for \"q\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "a token that ran out",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"q\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   },
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   },
+   {
+    "status": "done",
+    "text": "Web results for \"q\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0456&cx=partner-pub-8993703457585266%3A4862972284&q=q&safe=off&cse_tok=TOKEN-TWO&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "larger than 512 KiB",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "nearly 512 KiB",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. A title: Its words. (a.example) page: https://www.a.example/page",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "today's searches used up",
+  "steps": [
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search.",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=one&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   },
+   {
+    "status": "done",
+    "text": "Web results for \"two\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=two&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   },
+   {
+    "status": "done",
+    "text": "Web results for \"three\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=three&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   },
+   {
+    "status": "error",
+    "text": "I couldn't complete the web search."
+   },
+   {
+    "status": "done",
+    "text": "Web results for \"five\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=five&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "another language, safe",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=de&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=medium&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "a box's id with spaces around",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=other%3Abox",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=other%3Abox&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "entities stay as they came",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Q&amp;A &#8212; &lt;b&gt; &nbsp;x: Tom &amp; Jerry&#39;s &hellip; (a.example) page: https://www.a.example/page",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "other letters",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"Что такое тепловой насос?\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Тепловой насос — что это?: Тепловой насос переносит тепло. (пример.example) page: https://пример.example/страница?q=б\n2. ヒートポンプとは: 熱を 運ぶ。 (例え.example) page: https://例え.example/ヒートポンプ\n3. المضخة الحرارية: تنقل الحرارة (a.example) page: https://a.example/ar\n4. 😀 Pumps 🇷🇴: 👩‍👩‍👧 é (a.example) page: https://a.example/smile",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=%D0%A7%D1%82%D0%BE+%D1%82%D0%B0%D0%BA%D0%BE%D0%B5+%D1%82%D0%B5%D0%BF%D0%BB%D0%BE%D0%B2%D0%BE%D0%B9+%D0%BD%D0%B0%D1%81%D0%BE%D1%81%3F&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "a question with marks that are not seen",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"می\\u200cخواهم\\u00a0\\u00ad\\u200d\\u2028\\ufeff 👩\\u200d👧 \\x01\\x7f \\\\ \\\"it\\\"\\t—\\u3000end\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=%D9%85%DB%8C%E2%80%8C%D8%AE%D9%88%D8%A7%D9%87%D9%85%C2%A0%C2%AD%E2%80%8D%E2%80%A8%EF%BB%BF+%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7+%01%7F+%5C+%22it%22%09%E2%80%94%E3%80%80end&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "spaces of every kind",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. A   title\n on two lines: a b c d e f g h i​j k\u001f l (a.example) page: https://www.a.example/page",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "a question with spaces around",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"  heat   pump \\u00a0\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+++pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "letters that are broken",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. B�d A half: ��.: x (a.example) page: https://www.a.example/page",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "half a pair",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. a� b� 😀 \\ud83d A: �x� (a.example) page: https://a.example/",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "values that are no text",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. 7: null (a.example) page: https://a.example/\n2. :  () page: null\n3. true:  (b.example) page: https://b.example/",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "long texts",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT: word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word (a.example) page: https://a.example/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/\n2. B: жжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжж (b.example) page: https://b.example/",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "a text longer than 4096 bytes is none",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. : cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc (a.example) page: https://www.a.example/page\n2. C:  (c.example) page: https://c.example/",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "more than five, more than ten",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Title 0: Words 0. (s0.example) page: https://s0.example/0\n2. Title 1: Words 1. (s1.example) page: https://s1.example/1\n3. Title 2: Words 2. (s2.example) page: https://s2.example/2\n4. Title 3: Words 3. (s3.example) page: https://s3.example/3\n5. Title 4: Words 4. (s4.example) page: https://s4.example/4",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "exactly five",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Title 0: Its words. (s0.example) page: https://s0.example/0\n2. Title 1: Its words. (s1.example) page: https://s1.example/1\n3. Title 2: Its words. (s2.example) page: https://s2.example/2\n4. Title 3: Its words. (s3.example) page: https://s3.example/3\n5. Title 4: Its words. (s4.example) page: https://s4.example/4",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "one page twice",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. The longer title: the fuller words (a.example) page: https://a.example/x\n2. B: Its words. (b.example) page: https://b.example/",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "nearly the same page",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. A title: Its words. (a.example) page: https://a.example/x\n2. A title: Its words. (a.example) page: https://www.a.example/x\n3. A title: Its words. (a.example) page: https://a.example/x/\n4. A title: Its words. (a.example) page: https://a.example/x#part\n5. A title: Its words. (a.example) page: https://a.example/x?",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "with pictures",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. T0: Its words. (s0.example) page: https://s0.example/\n2. T3: Its words. (s3.example) page: https://s3.example/\n3. T4: Its words. (s4.example) page: https://s4.example/\n4. T11: Its words. (s11.example) page: https://s11.example/\n5. T1: Its words. (s1.example) page: https://s1.example/",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ten with pictures",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. P: Its words. (p.example) page: https://p.example/\n2. P0: Its words. (p0.example) page: https://p0.example/\n3. P1: Its words. (p1.example) page: https://p1.example/\n4. P2: Its words. (p2.example) page: https://p2.example/\n5. P3: Its words. (p3.example) page: https://p3.example/",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "longer than the message",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. T0: wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww (s0.example) page: https://s0.example/\n2. T1: wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww (s1.example) page: https://s1.example/\n3. T2: wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww (s2.example) page: https://s2.example/",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "a letter that is none",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. a\u0000b: Its words. (a.example) page: https://www.a.example/page",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "a code point that is nobody's",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"a\\u0378b\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example.org) page: https://wiki.example.org/Heat_pump\n2. Heat pumps & you: How they work. (energy.example.gov) page: https://energy.example.gov/heat-pumps?x=1&y=2",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=a%CD%B8b&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "a number with an end of its own",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. 1.50:  (a.example) page: https://a.example/",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "whose page it is, 1",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. T0: Its words. (a.example:8443) page: https://www.a.example:8443/x\n2. T1: Its words. (b.example) page: https://me:pw@b.example/x\n3. T2: Its words. (www.example) page: http://www.www.example\n4. T3: Its words. (WWW.A.example) page: https://WWW.A.example/\n5. T4: Its words. (Www.b.example) page: HTTPS://Www.b.example/",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "whose page it is, 2",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. T5: Its words. (c.example) page: //c.example/x\n2. T6: Its words. () page: d.example/x\n3. T7: Its words. () page: /only/a/path\n4. T8: Its words. () page: mailto:me@e.example\n5. T9: Its words. () page: https:///nohost",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "whose page it is, 3",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. T10: Its words. ([2001:db8::1]:80) page: https://[2001:db8::1]:80/x\n2. T11: Its words. (https://a.example/100%-wool) page: https://a.example/100%-wool\n3. T12: Its words. (a.example) page: https://a.example/ok%20x?bad=%zz\n4. T13: Its words. (https://a.example/#50%) page: https://a.example/#50%\n5. T14: Its words. (a.example) page: https://a.example/a b",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "whose page it is, 4",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. T15: Its words. (https://a b.example/) page: https://a b.example/\n2. T16: Its words. (https://a.example:port/) page: https://a.example:port/\n3. T17: Its words. (a.example:) page: https://a.example:/\n4. T18: Its words. (https://a.example\\x/) page: https://a.example\\x/\n5. T19: Its words. () page: a:b:c",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "whose page it is, 5",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. T20: Its words. (1a:b) page: 1a:b\n2. T21: Its words. (:x) page: :x\n3. T22: Its words. (https://a%41.example/) page: https://a%41.example/\n4. T23: Its words. (aé.example) page: https://a%c3%a9.example/\n5. T24: Its words. (a.example) page: https://a.example?x=/y@z",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "whose page it is, 6",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. T25: Its words. (c.example) page: https://a@b@c.example/\n2. T26: Its words. (https://a.example/) page: https://a.example/\n3. T27: Its words. (a.example) page: https://a.example/ü\n4. T28: Its words. (https://[::1/) page: https://[::1/\n5. T29: Its words. (https://::1/) page: https://::1/",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "whose page it is, 7",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. T30: Its words. (a\"b.example) page: https://a\"b.example/\n2. T31: Its words. (a<b>.example) page: https://a<b>.example/\n3. T32: Its words. (https://a|b.example/) page: https://a|b.example/\n4. T33: Its words. (https://a^b.example/) page: https://a^b.example/\n5. T34: Its words. (https://m e@a.example/) page: https://m e@a.example/",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "whose page it is, 8",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. T35: Its words. () page: x y/z:1\n2. T36: Its words. () page: ?a:b\n3. T37: Its words. () page: #\n4. T38: Its words. () page: *\n5. T39: Its words. (https://a.example:80:90/) page: https://a.example:80:90/",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "whose page it is, 9",
+  "steps": [
+   {
+    "status": "done",
+    "text": "Web results for \"heat pump\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n1. T42: Its words. (q.example) page: http+x.y-z://q.example/\n2. T40: Its words. ([fe80::1%en0]) page: https://[fe80::1%25en0]/\n3. T41: Its words. (https://[::1]x/) page: https://[::1]x/\n4. T44: Its words. (https://user%zz@a.example/) page: https://user%zz@a.example/",
+    "asked": [
+     "https://cse.google.com/cse/cse.js?cx=partner-pub-8993703457585266%3A4862972284",
+     "https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=en&cselibv=lib0123&cx=partner-pub-8993703457585266%3A4862972284&q=heat+pump&safe=off&cse_tok=TOKEN-ONE&callback=_&rurl=&searchtype=&exp=cc%2Capo"
+    ]
+   }
+  ]
+ }
+]

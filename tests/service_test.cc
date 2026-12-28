@@ -59,7 +59,7 @@ template <class Answer, class Request> Answer ask(const Request& m) {
     return r.reply;
 }
 
-// As she does: again with the same query until it is another phase.
+// As Nina's core does it (nina/tools.yaml, `again:`): again with the same query until it is another phase.
 SearchResults search(const char* query, int* times = nullptr) {
     SearchAsk m{};
     std::strcpy(m.query, query);
@@ -69,7 +69,7 @@ SearchResults search(const char* query, int* times = nullptr) {
         CHECK(std::chrono::steady_clock::now() - began < std::chrono::milliseconds(1000));  // tools.yaml's deadline_ms
         if (times) *times = i + 1;
         if (r.phase != SEARCH_ASKING) return r;
-        CHECK(!r.results_count);
+        CHECK(!r.text[0]);
         std::this_thread::sleep_for(std::chrono::milliseconds(50));
     }
     CHECK(!"an answer came");
@@ -97,18 +97,22 @@ int main(int argc, char** argv) {
 
     {
         ivx::search::Box box;
-        const std::string far = "https://far.example/" + std::string(600, 'x');
-        box.answer.insert(box.answer.rfind("]"), ", {\"unescapedUrl\": \"" + far + "\", \"titleNoFormatting\": \"" + std::string(300, 'T') + "\"}");
+        // As long as it gets: two lines that fit the message, and between them one that does not.
+        const auto page = [](const char* site, size_t n) {
+            return ", {\"unescapedUrl\": \"https://" + std::string(site) + ".example/\", \"contentNoFormatting\": \"" + std::string(n, 'x') + "\"}";
+        };
+        box.answer.insert(box.answer.rfind("]"), page("one", 4000) + page("two", 4000) + page("three", 3000));
         start(real, box.url());
         auto now = ask<SearchState>(SearchNow{});
         CHECK(now.has_stamp && now.stamp.link == PLUGIN_LINK_UNKNOWN && box.asked().empty());  // it asks nobody by itself
         int times = 0;
         const auto r = search("how does a MARKED WORD work", &times);
-        CHECK(times > 1 && r.phase == SEARCH_FOUND && r.results_count == 3);
-        CHECK(std::string(r.results[0].title) == "Heat pump - Example Wiki" && std::string(r.results[0].site) == "wiki.example");
-        CHECK(std::string(r.results[0].content) == "A heat pump moves heat from a cold place to a warm one.");
-        CHECK(std::string(r.results[1].page) == "https://energy.example/pumps?x=1&y=2");
-        CHECK(std::strlen(r.results[2].title) == 203 && !r.results[2].page[0] && std::string(r.results[2].site) == "far.example");  // never half an address
+        const std::string text = r.text;
+        CHECK(times > 1 && r.phase == SEARCH_FOUND);
+        CHECK(text.rfind("Web results for \"how does a MARKED WORD work\" (answer from them, ", 0) == 0);
+        CHECK(text.find("\n1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example) page: https://www.wiki.example/Heat_pump\n") != text.npos);
+        CHECK(text.find("\n3. : xxx") != text.npos && text.find("two.example") == text.npos && text.size() > 7000);
+        CHECK(text.ends_with("x (three.example) page: https://three.example/"));  // never half a line
         const auto after = ask<SearchState>(SearchNow{});
         CHECK(after.stamp.link == PLUGIN_LINK_WELL && after.stamp.revision > now.stamp.revision);
         std::puts("PASS SE-01 a search over TIPC: asking at once, then what was found");
@@ -129,7 +133,9 @@ int main(int argc, char** argv) {
         ivx::search::Box box;
         box.status = "429 Too Many Requests";
         start(real, box.url());
-        CHECK(search("another MARKED WORD").phase == SEARCH_FAILED && ask<SearchState>(SearchNow{}).stamp.link == PLUGIN_LINK_REFUSED);
+        const auto no = search("another MARKED WORD");
+        CHECK(no.phase == SEARCH_FAILED && std::string(no.text) == "I couldn't complete the web search.");
+        CHECK(ask<SearchState>(SearchNow{}).stamp.link == PLUGIN_LINK_REFUSED);
         const auto day = read(root + "/state/search/searches");
         std::ofstream(root + "/state/search/searches") << day.substr(0, 11) << "150\n";
         const int before = int(box.asked().size());

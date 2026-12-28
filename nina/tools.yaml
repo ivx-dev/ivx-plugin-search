@@ -1,4 +1,4 @@
-form: 2   # of nina/, as the specification of her plugins counts them (8.11); an older Nina says that she is too old
+form: 3   # of nina/, as nina-car counts them (`again:` is of form 3); an older Nina says that she is too old
 # Nina's web search: one operation of system.search.SearchControl, named by its two messages. It only reads.
 about: statement   # which of her classes it is about: what the web says, each with its source; it allows nothing
 state: {request: SearchNow, reply: SearchState}   # what she reads after Attach and after PluginChanged
@@ -12,7 +12,10 @@ tools:
       other reads. Never on a remark, small talk, a feeling or an opinion, and never to add to a conversation that asked
       for nothing looked up. One clear question, in the person's language or English. Never for the person's own things
       (their documents, mail, calendar, tasks, photos, files): the web does not have them, and web results are never
-      theirs. The first call sends it (SEARCH_ASKING); call it again with exactly the same query for what was found.
+      theirs.
     fields:
       query: {required: true, description: "the question, complete (who, what, where, when)"}
-    deadline_ms: 1000
+    deadline_ms: 1000        # of one call: nothing in the plugin waits for the network
+    # The first call sends the question. Nina's core asks the same again until another phase, not her model. A second more than
+    # the plugin's own 20 s (Search::Within), so that it is the plugin that says it failed.
+    again: {while: {phase: [SEARCH_ASKING]}, within_ms: 21000}

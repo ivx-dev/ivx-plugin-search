@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 #include "Cse.h"
+#include "Words.h"
 
 #include <nlohmann/json.hpp>
 
@@ -19,12 +20,6 @@ std::string between(const std::string& s, const std::string& from, const std::st
     return end == s.npos ? std::string() : s.substr(at, end - at);
 }
 
-std::string text(const Json& j, const char* key) {
-    if (!j.is_object()) return {};
-    const auto at = j.find(key);
-    return at != j.end() && at->is_string() ? at->get<std::string>() : std::string();
-}
-
 const Json& in(const Json& j, const char* key) {
     static const Json none;
     if (!j.is_object()) return none;
@@ -32,23 +27,44 @@ const Json& in(const Json& j, const char* key) {
     return at == j.end() ? none : *at;
 }
 
-// Its words with one space between them, and none around: a no-break space is one too.
-std::string oneLine(const std::string& s) {
+// A value as Nina Live's plugin reads it: a text, or any other's JSON; one longer than its buffer is none.
+std::string text(const Json& j, const char* key) {
+    if (!j.is_object()) return {};
+    const auto at = j.find(key);
+    if (at == j.end()) return {};
+    auto s = at->is_string() ? at->get<std::string>() : at->dump();
+    return s.size() > 4096 ? std::string() : s;
+}
+
+// The first JSON object of a script, as Go reads it: bytes that are no UTF-8, and one half of a pair of escapes, are U+FFFD.
+std::string object(const std::string& body) {
+    const auto from = body.find('{');
+    if (from == body.npos) return {};
+    const std::string s = valid(std::string_view(body).substr(from));
+    const auto unit = [&](size_t i) {  // of the escape \uXXXX there; -1: it is none
+        if (i + 6 > s.size() || s[i] != '\\' || s[i + 1] != 'u' || s.find_first_not_of("0123456789abcdefABCDEF", i + 2) < i + 6) return -1;
+        return std::stoi(s.substr(i + 2, 4), nullptr, 16);
+    };
     std::string out;
-    bool space = false;
+    int depth = 0;
+    bool text = false;
     for (size_t i = 0; i < s.size(); ++i) {
-        const auto c = static_cast<unsigned char>(s[i]);
-        const bool wide = c == 0xC2 && i + 1 < s.size() && static_cast<unsigned char>(s[i + 1]) == 0xA0;
-        if (c <= ' ' || wide) {
-            space = true;
-            i += wide;
+        const char c = s[i];
+        if (text && c == '\\') {
+            const int u = unit(i), next = u >= 0xD800 && u < 0xDC00 ? unit(i + 6) : -1;
+            const bool pair = next >= 0xDC00 && next < 0xE000;
+            const size_t n = pair ? 12 : u >= 0 ? 6 : 2;
+            out += u >= 0xD800 && u < 0xE000 && !pair ? "\\ufffd" : s.substr(i, n);
+            i += n - 1;
             continue;
         }
-        if (space && !out.empty()) out += ' ';
-        space = false;
-        out += s[i];
+        out += c;
+        if (c == '"') text = !text;
+        if (text) continue;
+        if (c == '{') ++depth;
+        if (c == '}' && !--depth) return out;
     }
-    return out;
+    return {};
 }
 
 const std::string& cx(const Options& o) { return o.cx.empty() ? DefaultCx : o.cx; }
@@ -89,14 +105,12 @@ std::string searchUrl(const std::string& from, const Options& o, const Token& t,
 
 Said said(const std::string& body) {
     // A script that calls `_` with the answer.
-    const auto from = body.find('{'), to = body.rfind('}');
-    if (from == body.npos || to == body.npos || to < from) return {{}, "not its answer"};
-    const auto j = Json::parse(body.begin() + long(from), body.begin() + long(to) + 1, nullptr, false);
-    if (!j.is_object()) return {{}, "not its answer"};
+    const auto j = Json::parse(object(body), nullptr, false);
+    if (!j.is_object()) return {{}, "not its answer", false};
     // Its number and not its message, which goes into a log and could have the question in it.
-    if (const auto& e = in(j, "error"); !e.is_null()) {
+    if (const auto& e = in(j, "error"); !text(e, "message").empty()) {
         const auto& code = in(e, "code");
-        return {{}, code.is_number_integer() ? "its error " + std::to_string(code.get<int64_t>()) : "an error of its own"};
+        return {{}, code.is_number_integer() ? "its error " + std::to_string(code.get<int64_t>()) : "an error of its own", true};
     }
     Said out;
     const auto& all = in(j, "results");
@@ -105,8 +119,8 @@ Said said(const std::string& body) {
         Result r;
         r.url = text(one, "unescapedUrl");
         if (r.url.empty()) continue;
-        r.title = oneLine(text(one, "titleNoFormatting"));
-        r.content = oneLine(text(one, "contentNoFormatting"));
+        r.title = trimmed(text(one, "titleNoFormatting"));
+        r.content = singleSpaced(text(one, "contentNoFormatting"));
         r.thumbnail = text(in(in(one, "richSnippet"), "cseThumbnail"), "src");
         out.results.push_back(std::move(r));
     }

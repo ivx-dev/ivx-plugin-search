@@ -74,11 +74,4 @@ std::vector<Result> ranked(const std::vector<std::pair<std::string, std::vector<
     return grouped(std::move(all));
 }
 
-std::string site(const std::string& url) {
-    std::string host = key(url);
-    host = host.substr(0, host.find_first_of("/?#"));
-    if (const auto at = host.rfind('@'); at != host.npos) host.erase(0, at + 1);
-    return host.starts_with("www.") ? host.substr(4) : host;
-}
-
 }  // namespace ivx::search

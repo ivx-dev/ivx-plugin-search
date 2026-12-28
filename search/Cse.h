@@ -33,7 +33,8 @@ std::string searchUrl(const std::string& from, const Options& o, const Token& t,
 
 struct Said {
     std::vector<Result> results;  // in Google's order
-    std::string problem;          // what it says went wrong; empty: nothing
+    std::string problem = {};     // what it says went wrong; empty: nothing
+    bool refused = false;         // it says so itself: the token is no good any more
 };
 Said said(const std::string& body);
 

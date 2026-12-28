@@ -6,7 +6,7 @@
 import os, pathlib, shlex, subprocess, sys
 
 root = pathlib.Path(__file__).resolve().parents[1]
-CSE, RANKED, SEARCH = "search/Cse.cpp", "search/Ranked.cpp", "search/Search.cpp"
+CSE, RANKED, SEARCH, WORDS = "search/Cse.cpp", "search/Ranked.cpp", "search/Search.cpp", "search/Words.cpp"
 NODE = "apps/SearchPlugin/impl/SearchPlugin_handlers.cc"
 M = [
  (CSE, "the question is sent as it is", '"&q=" + escaped(query)', '"&q=" + query'),
@@ -17,7 +17,8 @@ M = [
  (RANKED, "pictures are not kept together", "return grouped(std::move(all));", "return all;"),
  (SEARCH, "the same question goes out again", "if (at->outcome.phase == Phase::Asking) return {};", ""),
  (SEARCH, "a question that never ends", "now - at->asked >= Within", "false"),
- (SEARCH, "a bad token is kept", "    if (!well) {\n        token_.reset();  // a new one next time\n", "    if (!well) {\n"),
+ (SEARCH, "a bad token is kept", "        if (a.what == net::Answer::Answered) token_.reset();  // a new one next time\n", ""),
+ (SEARCH, "a good token is dropped", "if (a.what == net::Answer::Answered) token_.reset();", "token_.reset();"),
  (SEARCH, "a token for ever", "|| hooks_.ms() >= until_", ""),
  (SEARCH, "another box with the first one's token", "|| tokenOf_ != box", ""),
  (SEARCH, "no end to a day's searches", "if (day_.count >= Daily) {", "if (false) {"),
@@ -25,13 +26,18 @@ M = [
  (SEARCH, "a failure is no news", "    reach(r);\n}\n\nOutcome", "}\n\nOutcome"),
  (NODE, "the settings are forgotten at a start", "    s.search->choose(chosen(s));\n    const bool tls", "    const bool tls"),
  (NODE, "today's count is not kept", "if (!writeDay(d))", "if (false && !writeDay(d))"),
- (NODE, "half an address", "if (r.url.size() < sizeof to.page) put", "put"),
+ (NODE, "her words do not arrive", "put(out.text, o.text);", ""),
+ (WORDS, "six results", "if (n == Shown) break;", "if (n == Shown + 1) break;"),
+ (WORDS, "half a result", "if (out.size() + line.size() > Longest) continue;", "line.resize(std::min(line.size(), Longest - out.size()));"),
+ (WORDS, "a mark that is not seen", "else if (printed(c))", "else if (c >= ' ' && c != 0x7F)"),
+ (WORDS, "a broken address has a host", "if (!unescaped(rest, false)) return {};", ""),
+ (CSE, "half a pair ends it all", 'pair ? "\\\\ufffd" : s.substr(i, n)', 'pair ? s.substr(i, n) : s.substr(i, n)'),
  ("plugin.yaml", "another host than the one it asks", "hosts: [cse.google.com]", "hosts: [www.google.com]"),
 ]
 part = sys.argv[1] if len(sys.argv) > 1 else ""
 bazel = shlex.split(os.environ.get("BAZEL", "scripts/bazel"))
 def test():
-    return subprocess.run([*bazel, "test", "//search:all", "//tests:all"], cwd=root, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+    return subprocess.run([*bazel, "test", "//search:all", "//parity:all", "//tests:all"], cwd=root, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
 left = 0
 if test().returncode:
     sys.exit("the tests fail with no fault in")

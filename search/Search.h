@@ -5,6 +5,7 @@
 
 #include "Cse.h"
 #include "Get.h"
+#include "Words.h"
 
 #include <cstdint>
 #include <functional>
@@ -19,7 +20,7 @@ enum class Reached { NotAsked, Well, Unreachable, Refused };
 
 struct Outcome {
     Phase phase = Phase::Asking;
-    std::vector<Result> results = {};  // the first `Top`
+    std::string text = {};  // what her model is given
 };
 
 // How many searches a day has had, "2026-12-29", by the car's clock.
@@ -30,9 +31,9 @@ struct Day {
 
 class Search {
 public:
-    static constexpr size_t Top = 5;
     static constexpr int Daily = 150;               // Nina Live's
     static constexpr int64_t Within = 20'000;       // ms: longer is no answer
+    static constexpr size_t MaxAnswer = 512 << 10;  // bytes: a longer one is none
     static constexpr int64_t TokenFor = 3'600'000;  // ms
     static constexpr int64_t Kept = 120'000;        // ms: an answer that nobody fetched
     static constexpr size_t Most = 4;               // questions at a time; the oldest goes
@@ -49,8 +50,8 @@ public:
 
     void choose(Options o);  // for what is asked from now on
 
-    // At once. The first time the question goes out, and it is Asking; asked again with the same words, what came. What was
-    // fetched is gone here: asked once more, it goes out anew.
+    // At once. The first time the question goes out, and it is Asking; asked the same again (Nina's core does it), what
+    // came. What was fetched is gone here: asked once more, it goes out anew.
     Outcome ask(const std::string& query);
 
     void got(uint64_t question, const net::Answer& a);  // what came of a `send`
@@ -61,7 +62,7 @@ public:
 private:
     struct Question {
         uint64_t id;
-        std::string key, query;
+        std::string query;
         Options options;
         int64_t asked;
         bool script = false;  // the token is what it waits for

@@ -6,8 +6,8 @@ COPTS = ["-std=c++20", "-Wall", "-Wextra", "-Wno-missing-field-initializers"]
 cc_library(
     name = "search",
     copts = COPTS,
-    srcs = ["Cse.cpp", "Ranked.cpp", "Search.cpp"],
-    hdrs = ["Cse.h", "Ranked.h", "Search.h"],
+    srcs = ["Cse.cpp", "Ranked.cpp", "Search.cpp", "Words.cpp"],
+    hdrs = ["Cse.h", "Ranked.h", "Search.h", "Words.h"],
     includes = ["."],
     visibility = ["//visibility:public"],
     deps = ["@ivx_hmi//plugins/common:net", "@nlohmann_json//:json"],

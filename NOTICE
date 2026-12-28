@@ -3,13 +3,14 @@ Licensed under the GNU Affero General Public License v3.0 (LICENSE), but for wha
 endorsed by Google or the SearXNG project.
 
 It is a port to C++ of Nina Live's web search, and so carries its licence:
-  - search/Cse.*, search/Ranked.* and the tests' cases are after nina-search-plugin (github.com/nina-ai-dev, AGPL-3.0,
+  - search/Cse.*, search/Ranked.* and the tests' cases, parity/cases.json among them, are after nina-search-plugin (github.com/nina-ai-dev, AGPL-3.0,
     Copyright (c) 2026 ibnHatab), whose merging, scoring and grouping follow SearXNG's searx/results.py, and whose
     request to Google's search box follows SearXNG's searx/engines/google_cse.py (github.com/searxng/searxng, AGPL-3.0).
     No file of SearXNG is copied.
-  - search/Search.* and the words of nina/tools.yaml and nina/prompt.md are after nina-live's websearch/websearch.go
+  - search/Search.*, search/Words.*, parity/expected.json (what it gives) and the words of nina/tools.yaml and nina/prompt.md are after nina-live's websearch/websearch.go
     (github.com/nina-ai-dev, GPL-3.0), which the GPL's section 13 allows in a work under the AGPL-3.0.
 
 system/, apps/*/lib, apps/*/main, apps/*/library, proto/ and config/ are made by ivx-hmi's plugin generator and Theia's
 (github.com/ivx-dev/ivx-hmi, github.com/perotheia/theia), scripts/bazel and .bazelrc are ivx-hmi's: Apache-2.0.
+packaging/ and .github/workflows/release.yml are after ivx-skills' templates (github.com/ivx-dev/ivx-skills), Apache-2.0.
 nlohmann/json is linked in (MIT, Copyright (c) 2013-2025 Niels Lohmann).

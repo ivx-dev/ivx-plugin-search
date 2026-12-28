@@ -40,16 +40,10 @@ void together() {
     for (int i = 1; i <= 9; ++i) many.push_back({"p" + std::to_string(i), "p" + std::to_string(i), "", "x"});
     CHECK(titles(ranked({{"e", many}})) == "p0|p1|p2|p3|p4|p5|p6|p7|p8|a|p9");
 }
-
-void sites() {
-    CHECK(site("https://www.wiki.example/Heat_pump") == "wiki.example" && site("http://a.example?x=1") == "a.example");
-    CHECK(site("https://me@b.example:8443/#x") == "b.example:8443" && site("") == "");
-}
 }  // namespace
 
 int main() {
     merged();
     together();
-    sites();
     return failed ? 1 : 0;
 }

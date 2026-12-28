@@ -66,20 +66,21 @@ void well() {
     One one(box);
     CHECK(one.search.reached() == Reached::NotAsked);
     CHECK(one.search.ask("Heat pump, & you?").phase == Phase::Asking);
-    CHECK(one.search.ask("heat  pump, & you").phase == Phase::Asking);  // the same question: not sent twice
+    CHECK(one.search.ask("Heat pump, & you?").phase == Phase::Asking);  // the same question: not sent twice
     one.one();
     one.one();
     const auto found = one.search.ask("Heat pump, & you?");
-    CHECK(found.phase == Phase::Found && found.results.size() == 2 && box.scripts() == 1 && box.searches() == 1);
-    if (found.results.size() != 2) return;
-    CHECK(found.results[0].title == "Heat pump - Example Wiki" && site(found.results[0].url) == "wiki.example");
-    CHECK(found.results[0].content == "A heat pump moves heat from a cold place to a warm one.");
+    CHECK(found.phase == Phase::Found && box.scripts() == 1 && box.searches() == 1);
+    CHECK(found.text ==
+          "Web results for \"Heat pump, & you?\" (answer from them, say the source in a few words, never its page's address; they may be partial):\n"
+          "1. Heat pump - Example Wiki: A heat pump moves heat from a cold place to a warm one. (wiki.example) page: https://www.wiki.example/Heat_pump\n"
+          "2. Heat pumps & you: How they work. (energy.example) page: https://energy.example/pumps?x=1&y=2");
     CHECK(one.search.reached() == Reached::Well && one.changes == 1 && one.kept.count == 1 && one.kept.date == "2026-12-29");
     const auto sent = box.asked().at(1);
     CHECK(has(sent, "q=Heat+pump%2C+%26+you%3F&") && has(sent, "cse_tok=TOKEN-ONE") && has(sent, "\r\nReferer: https://cse.google.com/\r\n"));
     CHECK(has(sent, "\r\nUser-Agent: Nina/") && !has(sent, "Mozilla") && !has(sent, "Cookie"));
     // Fetched, it is gone: asked again it goes out anew, with the token it has. After an hour, a new one.
-    CHECK(one.whole("heat pump, & you", 1).phase == Phase::Found && box.scripts() == 1 && box.searches() == 2);
+    CHECK(one.whole("Heat pump, & you?", 1).phase == Phase::Found && box.scripts() == 1 && box.searches() == 2);
     one.now += Search::TokenFor;
     CHECK(one.whole("another", 2).phase == Phase::Found && box.scripts() == 2 && one.kept.count == 3);
     // Another box has a token of its own.
@@ -142,7 +143,7 @@ void inTime() {
     one.now += Search::Kept + 1;
     CHECK(one.search.ask("y").phase == Phase::Asking);
     one.one();
-    CHECK(one.search.ask("  ? ").phase == Phase::Failed);
+    CHECK(one.search.ask("  \n ").text == "a question is needed");
 }
 
 void aDay() {

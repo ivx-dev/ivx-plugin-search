@@ -155,18 +155,12 @@ void SearchPlugin::handle_info(const char* info, SearchPluginState& s) {
 
 SearchState SearchPlugin::handle_call(const SearchNow&, SearchPluginState& s) { return whole(s); }
 
+static_assert(sizeof SearchResults{}.text > Longest);
 SearchResults SearchPlugin::handle_call(const SearchAsk& m, SearchPluginState& s) {
     SearchResults out{};
     const auto o = s.search->ask(m.query);
     out.phase = o.phase == Phase::Found ? SEARCH_FOUND : o.phase == Phase::Failed ? SEARCH_FAILED : SEARCH_ASKING;
-    for (const auto& r : o.results) {
-        if (out.results_count == std::size(out.results)) break;
-        auto& to = out.results[out.results_count++];
-        put(to.title, r.title);
-        put(to.content, r.content);
-        put(to.site, site(r.url));
-        if (r.url.size() < sizeof to.page) put(to.page, r.url);
-    }
+    put(out.text, o.text);
     return out;
 }
 

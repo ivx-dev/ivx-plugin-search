@@ -16,7 +16,7 @@ add_subdirectory(${IVX_HMI}/plugins/common ${CMAKE_BINARY_DIR}/plugins_common)
 add_subdirectory(${IVX_HMI}/plugins/common/net ${CMAKE_BINARY_DIR}/plugin_net)
 include(${IVX_HMI}/plugins/plugin.cmake)
 ivx_plugin(search PACKAGE search NODE Search QML Search.View IMPORTS ivx_plugin
-           SOURCES search/Cse.cpp search/Ranked.cpp search/Search.cpp INCLUDES search ${NLOHMANN_JSON_INCLUDE})
+           SOURCES search/Cse.cpp search/Ranked.cpp search/Search.cpp search/Words.cpp INCLUDES search ${NLOHMANN_JSON_INCLUDE})
 target_link_libraries(search PRIVATE plugin_net)
 # The licence and the notice go with the program (AGPL-3.0).
 install(FILES LICENSE NOTICE DESTINATION ${CMAKE_INSTALL_DATADIR}/ivx/plugins/search)

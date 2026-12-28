@@ -38,7 +38,7 @@ _({"cursor": {}, "results": [
     if (s.results.size() != 2) return;
     CHECK(s.results[0].url == "https://wiki.example.org/Heat_pump" && s.results[0].title == "Heat pump - Example Wiki");
     CHECK(s.results[0].content == "A heat pump moves heat from a cold place to a warm one." && s.results[0].thumbnail == "https://img.example.org/t.jpg");
-    CHECK(s.results[1].url == "https://energy.example.gov/heat-pumps?x=1&y=2" && s.results[1].content.empty() && s.results[1].thumbnail.empty());
+    CHECK(s.results[1].url == "https://energy.example.gov/heat-pumps?x=1&y=2" && s.results[1].content == "null" && s.results[1].thumbnail.empty());
 
     const auto no = said(R"(_({"error": {"code": 429, "message": "Too many requests for my question"}});)");
     CHECK(no.results.empty() && no.problem == "its error 429");  // the message could have the question in it

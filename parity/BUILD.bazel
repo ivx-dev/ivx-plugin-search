@@ -1,0 +1,12 @@
+load("@rules_cc//cc:defs.bzl", "cc_test")
+
+# This port and Nina Live's own search over the same inputs. What Live's gives is recorded (run.sh): no Go is needed here.
+cc_test(
+    name = "parity_test",
+    size = "small",
+    srcs = ["parity_test.cpp"],
+    args = ["$(rootpath :cases.json)", "$(rootpath :expected.json)", "$(rootpath :differences.json)"],
+    copts = ["-std=c++20", "-Wall", "-Wextra", "-Wno-missing-field-initializers"],
+    data = [":cases.json", ":differences.json", ":expected.json"],
+    deps = ["//search", "@nlohmann_json//:json"],
+)

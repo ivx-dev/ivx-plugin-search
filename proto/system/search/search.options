@@ -7,11 +7,7 @@
 # override per field with an .art `[max_size:N]` / `[max_count:N]` option
 # (also: fixed_count, fixed_length, int_size, type:FT_*).
 
-system_search.SearchResult.title   max_size:204
-system_search.SearchResult.content   max_size:604
-system_search.SearchResult.site   max_size:96
-system_search.SearchResult.page   max_size:504
-system_search.SearchResults.results   max_count:5
+system_search.SearchResults.text   max_size:8004
 system_search.SearchAsk.query   max_size:404
 system_search.SearchSettings.lang   max_size:12
 system_search.SearchSettings.cx   max_size:96

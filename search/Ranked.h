@@ -22,6 +22,4 @@ struct Result {
 // results with a picture are kept together, and those without: up to 8 more within 20 places.
 std::vector<Result> ranked(const std::vector<std::pair<std::string, std::vector<Result>>>& found);
 
-std::string site(const std::string& url);  // its host, without "www."
-
 }  // namespace ivx::search

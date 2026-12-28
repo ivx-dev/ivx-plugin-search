@@ -1,0 +1,1873 @@
+[
+{
+"name": "its answer, its box's id",
+"cx": "partner-pub-0000000000000000:test",
+"steps": [
+{
+"query": "heat pump & you",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "the token is kept for an hour",
+"steps": [
+{
+"query": "heat pump & you",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+},
+{
+"at": 10,
+"query": "again",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-TWO\",\n  \"cselibVersion\": \"lib0456\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+}
+},
+{
+"at": 3599,
+"query": "nearly"
+},
+{
+"at": 3600,
+"query": "later"
+}
+]
+},
+{
+"name": "its error, and a new token after it",
+"steps": [
+{
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"error\": {\"code\": 429, \"message\": \"Too many requests\"}});\n"
+}
+},
+{
+"at": 1,
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-TWO\",\n  \"cselibVersion\": \"lib0456\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "two services merged",
+"query": "q",
+"lists": {
+"a": [
+{
+"url": "http://example.org/one",
+"title": "One",
+"content": "short"
+},
+{
+"url": "https://example.org/two",
+"title": "Two"
+},
+{
+"url": "https://example.org/three",
+"title": "Three",
+"thumbnail": "p"
+},
+{
+"url": "https://www.example.org/three/",
+"title": "Another three"
+}
+],
+"b": [
+{
+"url": "https://example.org/three",
+"title": "Three, in full",
+"content": "three's longer text"
+},
+{
+"url": "https://example.org/one",
+"title": "One",
+"content": "a longer description"
+},
+{
+"url": "https://example.org/four",
+"title": "Four",
+"thumbnail": "p"
+}
+]
+}
+},
+{
+"name": "a page of results, grouped",
+"query": "q",
+"lists": {
+"e": [
+{
+"url": "p1",
+"title": "p1",
+"thumbnail": "x"
+},
+{
+"url": "a",
+"title": "a",
+"thumbnail": ""
+},
+{
+"url": "b",
+"title": "b",
+"thumbnail": ""
+},
+{
+"url": "p2",
+"title": "p2",
+"thumbnail": "x"
+},
+{
+"url": "p3",
+"title": "p3",
+"thumbnail": "x"
+},
+{
+"url": "c",
+"title": "c",
+"thumbnail": ""
+}
+]
+}
+},
+{
+"name": "quotes and brackets",
+"steps": [
+{
+"query": "q \"x\"",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://a.example/?x=1&y=<2>\", \"titleNoFormatting\": \"\\\"Quoted\\\" \\\\ title\", \"contentNoFormatting\": \"line\\none \"}]});"
+}
+}
+]
+},
+{
+"name": "the query's letters",
+"steps": [
+{
+"query": "ă b&c/~ 100% +1 #x",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "in SearXNG's order, 1",
+"query": "question 1",
+"lists": {
+"google cse": [
+{
+"url": "https://site0.example/page/0",
+"title": "Page 0",
+"thumbnail": ""
+},
+{
+"url": "https://site4.example/page/4",
+"title": "Page 4",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site5.example/page/5",
+"title": "Page 5",
+"thumbnail": "x"
+},
+{
+"url": "https://site6.example/page/6",
+"title": "Page 6",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site7.example/page/7",
+"title": "Page 7",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site1.example/page/1",
+"title": "Page 1",
+"thumbnail": ""
+},
+{
+"url": "https://site8.example/page/8",
+"title": "Page 8",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site9.example/page/9",
+"title": "Page 9",
+"thumbnail": "x"
+},
+{
+"url": "https://site10.example/page/10",
+"title": "Page 10",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site11.example/page/11",
+"title": "Page 11",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site12.example/page/12",
+"title": "Page 12",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site13.example/page/13",
+"title": "Page 13",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site14.example/page/14",
+"title": "Page 14",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site15.example/page/15",
+"title": "Page 15",
+"thumbnail": "x"
+},
+{
+"url": "https://site16.example/page/16",
+"title": "Page 16",
+"thumbnail": "x"
+},
+{
+"url": "https://site17.example/page/17",
+"title": "Page 17",
+"thumbnail": "x"
+},
+{
+"url": "https://site2.example/page/2",
+"title": "Page 2",
+"thumbnail": ""
+},
+{
+"url": "https://www.site3.example/page/3",
+"title": "Page 3",
+"thumbnail": ""
+},
+{
+"url": "https://www.site18.example/page/18",
+"title": "Page 18",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site19.example/page/19",
+"title": "Page 19",
+"thumbnail": "x"
+}
+]
+}
+},
+{
+"name": "in SearXNG's order, 2",
+"query": "question 2",
+"lists": {
+"google cse": [
+{
+"url": "https://www.site0.example/page/0",
+"title": "Page 0",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site1.example/page/1",
+"title": "Page 1",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site2.example/page/2",
+"title": "Page 2",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site3.example/page/3",
+"title": "Page 3",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site4.example/page/4",
+"title": "Page 4",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site5.example/page/5",
+"title": "Page 5",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site6.example/page/6",
+"title": "Page 6",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site7.example/page/7",
+"title": "Page 7",
+"thumbnail": "x"
+},
+{
+"url": "https://site8.example/page/8",
+"title": "Page 8",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site9.example/page/9",
+"title": "Page 9",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site10.example/page/10",
+"title": "Page 10",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site11.example/page/11",
+"title": "Page 11",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site12.example/page/12",
+"title": "Page 12",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site13.example/page/13",
+"title": "Page 13",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site14.example/page/14",
+"title": "Page 14",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site15.example/page/15",
+"title": "Page 15",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site16.example/page/16",
+"title": "Page 16",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site17.example/page/17",
+"title": "Page 17",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site18.example/page/18",
+"title": "Page 18",
+"thumbnail": "x"
+},
+{
+"url": "https://site19.example/page/19",
+"title": "Page 19",
+"thumbnail": "x"
+}
+]
+}
+},
+{
+"name": "in SearXNG's order, 3",
+"query": "question 3",
+"lists": {
+"google cse": [
+{
+"url": "https://www.site0.example/page/0",
+"title": "Page 0",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site1.example/page/1",
+"title": "Page 1",
+"thumbnail": "x"
+},
+{
+"url": "https://site2.example/page/2",
+"title": "Page 2",
+"thumbnail": "x"
+},
+{
+"url": "https://site3.example/page/3",
+"title": "Page 3",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site4.example/page/4",
+"title": "Page 4",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site9.example/page/9",
+"title": "Page 9",
+"thumbnail": ""
+},
+{
+"url": "https://site5.example/page/5",
+"title": "Page 5",
+"thumbnail": "x"
+},
+{
+"url": "https://site10.example/page/10",
+"title": "Page 10",
+"thumbnail": ""
+},
+{
+"url": "https://site6.example/page/6",
+"title": "Page 6",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site11.example/page/11",
+"title": "Page 11",
+"thumbnail": ""
+},
+{
+"url": "https://site7.example/page/7",
+"title": "Page 7",
+"thumbnail": "x"
+},
+{
+"url": "https://site8.example/page/8",
+"title": "Page 8",
+"thumbnail": "x"
+},
+{
+"url": "https://site12.example/page/12",
+"title": "Page 12",
+"thumbnail": "x"
+},
+{
+"url": "https://site13.example/page/13",
+"title": "Page 13",
+"thumbnail": "x"
+},
+{
+"url": "https://site14.example/page/14",
+"title": "Page 14",
+"thumbnail": "x"
+},
+{
+"url": "https://site15.example/page/15",
+"title": "Page 15",
+"thumbnail": "x"
+},
+{
+"url": "https://site16.example/page/16",
+"title": "Page 16",
+"thumbnail": "x"
+},
+{
+"url": "https://site17.example/page/17",
+"title": "Page 17",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site18.example/page/18",
+"title": "Page 18",
+"thumbnail": "x"
+},
+{
+"url": "https://site19.example/page/19",
+"title": "Page 19",
+"thumbnail": "x"
+}
+]
+}
+},
+{
+"name": "in SearXNG's order, 4",
+"query": "question 4",
+"lists": {
+"google cse": [
+{
+"url": "https://site0.example/page/0",
+"title": "Page 0",
+"thumbnail": "x"
+},
+{
+"url": "https://site1.example/page/1",
+"title": "Page 1",
+"thumbnail": "x"
+},
+{
+"url": "https://site2.example/page/2",
+"title": "Page 2",
+"thumbnail": "x"
+},
+{
+"url": "https://site3.example/page/3",
+"title": "Page 3",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site9.example/page/9",
+"title": "Page 9",
+"thumbnail": ""
+},
+{
+"url": "https://site4.example/page/4",
+"title": "Page 4",
+"thumbnail": "x"
+},
+{
+"url": "https://site5.example/page/5",
+"title": "Page 5",
+"thumbnail": "x"
+},
+{
+"url": "https://site10.example/page/10",
+"title": "Page 10",
+"thumbnail": ""
+},
+{
+"url": "https://site6.example/page/6",
+"title": "Page 6",
+"thumbnail": "x"
+},
+{
+"url": "https://site7.example/page/7",
+"title": "Page 7",
+"thumbnail": "x"
+},
+{
+"url": "https://site8.example/page/8",
+"title": "Page 8",
+"thumbnail": "x"
+},
+{
+"url": "https://site11.example/page/11",
+"title": "Page 11",
+"thumbnail": ""
+},
+{
+"url": "https://site13.example/page/13",
+"title": "Page 13",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site14.example/page/14",
+"title": "Page 14",
+"thumbnail": "x"
+},
+{
+"url": "https://site15.example/page/15",
+"title": "Page 15",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site16.example/page/16",
+"title": "Page 16",
+"thumbnail": "x"
+},
+{
+"url": "https://site17.example/page/17",
+"title": "Page 17",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site18.example/page/18",
+"title": "Page 18",
+"thumbnail": "x"
+},
+{
+"url": "https://site12.example/page/12",
+"title": "Page 12",
+"thumbnail": ""
+},
+{
+"url": "https://site19.example/page/19",
+"title": "Page 19",
+"thumbnail": "x"
+}
+]
+}
+},
+{
+"name": "in SearXNG's order, 5",
+"query": "question 5",
+"lists": {
+"google cse": [
+{
+"url": "https://site0.example/page/0",
+"title": "Page 0",
+"thumbnail": ""
+},
+{
+"url": "https://site9.example/page/9",
+"title": "Page 9",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site1.example/page/1",
+"title": "Page 1",
+"thumbnail": ""
+},
+{
+"url": "https://site10.example/page/10",
+"title": "Page 10",
+"thumbnail": "x"
+},
+{
+"url": "https://site2.example/page/2",
+"title": "Page 2",
+"thumbnail": ""
+},
+{
+"url": "https://www.site3.example/page/3",
+"title": "Page 3",
+"thumbnail": ""
+},
+{
+"url": "https://www.site4.example/page/4",
+"title": "Page 4",
+"thumbnail": ""
+},
+{
+"url": "https://site5.example/page/5",
+"title": "Page 5",
+"thumbnail": ""
+},
+{
+"url": "https://www.site11.example/page/11",
+"title": "Page 11",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site12.example/page/12",
+"title": "Page 12",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site13.example/page/13",
+"title": "Page 13",
+"thumbnail": "x"
+},
+{
+"url": "https://site14.example/page/14",
+"title": "Page 14",
+"thumbnail": "x"
+},
+{
+"url": "https://site6.example/page/6",
+"title": "Page 6",
+"thumbnail": ""
+},
+{
+"url": "https://www.site15.example/page/15",
+"title": "Page 15",
+"thumbnail": "x"
+},
+{
+"url": "https://site16.example/page/16",
+"title": "Page 16",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site7.example/page/7",
+"title": "Page 7",
+"thumbnail": ""
+},
+{
+"url": "https://www.site17.example/page/17",
+"title": "Page 17",
+"thumbnail": "x"
+},
+{
+"url": "https://site8.example/page/8",
+"title": "Page 8",
+"thumbnail": ""
+},
+{
+"url": "https://www.site18.example/page/18",
+"title": "Page 18",
+"thumbnail": ""
+},
+{
+"url": "https://site19.example/page/19",
+"title": "Page 19",
+"thumbnail": ""
+}
+]
+}
+},
+{
+"name": "in SearXNG's order, 6",
+"query": "question 6",
+"lists": {
+"google cse": [
+{
+"url": "https://www.site0.example/page/0",
+"title": "Page 0",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site1.example/page/1",
+"title": "Page 1",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site2.example/page/2",
+"title": "Page 2",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site3.example/page/3",
+"title": "Page 3",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site4.example/page/4",
+"title": "Page 4",
+"thumbnail": "x"
+},
+{
+"url": "https://site5.example/page/5",
+"title": "Page 5",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site6.example/page/6",
+"title": "Page 6",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site7.example/page/7",
+"title": "Page 7",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site8.example/page/8",
+"title": "Page 8",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site9.example/page/9",
+"title": "Page 9",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site10.example/page/10",
+"title": "Page 10",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site11.example/page/11",
+"title": "Page 11",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site12.example/page/12",
+"title": "Page 12",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site18.example/page/18",
+"title": "Page 18",
+"thumbnail": ""
+},
+{
+"url": "https://www.site13.example/page/13",
+"title": "Page 13",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site14.example/page/14",
+"title": "Page 14",
+"thumbnail": "x"
+},
+{
+"url": "https://site15.example/page/15",
+"title": "Page 15",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site16.example/page/16",
+"title": "Page 16",
+"thumbnail": "x"
+},
+{
+"url": "https://site19.example/page/19",
+"title": "Page 19",
+"thumbnail": ""
+},
+{
+"url": "https://www.site17.example/page/17",
+"title": "Page 17",
+"thumbnail": "x"
+}
+]
+}
+},
+{
+"name": "in SearXNG's order, 7",
+"query": "question 7",
+"lists": {
+"google cse": [
+{
+"url": "https://www.site0.example/page/0",
+"title": "Page 0",
+"thumbnail": "x"
+},
+{
+"url": "https://site9.example/page/9",
+"title": "Page 9",
+"thumbnail": ""
+},
+{
+"url": "https://www.site1.example/page/1",
+"title": "Page 1",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site2.example/page/2",
+"title": "Page 2",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site10.example/page/10",
+"title": "Page 10",
+"thumbnail": ""
+},
+{
+"url": "https://site11.example/page/11",
+"title": "Page 11",
+"thumbnail": ""
+},
+{
+"url": "https://www.site3.example/page/3",
+"title": "Page 3",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site12.example/page/12",
+"title": "Page 12",
+"thumbnail": ""
+},
+{
+"url": "https://www.site4.example/page/4",
+"title": "Page 4",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site5.example/page/5",
+"title": "Page 5",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site6.example/page/6",
+"title": "Page 6",
+"thumbnail": "x"
+},
+{
+"url": "https://site7.example/page/7",
+"title": "Page 7",
+"thumbnail": "x"
+},
+{
+"url": "https://site13.example/page/13",
+"title": "Page 13",
+"thumbnail": ""
+},
+{
+"url": "https://site8.example/page/8",
+"title": "Page 8",
+"thumbnail": "x"
+},
+{
+"url": "https://site14.example/page/14",
+"title": "Page 14",
+"thumbnail": ""
+},
+{
+"url": "https://www.site16.example/page/16",
+"title": "Page 16",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site17.example/page/17",
+"title": "Page 17",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site15.example/page/15",
+"title": "Page 15",
+"thumbnail": ""
+},
+{
+"url": "https://site18.example/page/18",
+"title": "Page 18",
+"thumbnail": "x"
+},
+{
+"url": "https://www.site19.example/page/19",
+"title": "Page 19",
+"thumbnail": "x"
+}
+]
+}
+},
+{
+"name": "no results",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": []});"
+}
+}
+]
+},
+{
+"name": "no list of results",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "_({});"
+}
+}
+]
+},
+{
+"name": "results that are no list",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "_({\"results\": 3});"
+}
+}
+]
+},
+{
+"name": "results without an address",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"titleNoFormatting\": \"no address\"}, {\"unescapedUrl\": \"\", \"titleNoFormatting\": \"A title\", \"contentNoFormatting\": \"Its words.\"}]});"
+}
+}
+]
+},
+{
+"name": "an empty answer",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": ""
+}
+}
+]
+},
+{
+"name": "a page and no answer",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "<!DOCTYPE html><html><body>Sorry...</body></html>"
+}
+}
+]
+},
+{
+"name": "a page with a script",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "<html><script>x = {a: 1};</script></html>"
+}
+}
+]
+},
+{
+"name": "cut short",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richS"
+}
+}
+]
+},
+{
+"name": "something after the answer",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "_({\"results\": [{\"unescapedUrl\": \"https://a.example/\", \"titleNoFormatting\": \"T\"}]}); done({});"
+}
+}
+]
+},
+{
+"name": "an error without a message",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "_({\"error\": {\"code\": 500, \"message\": \"\"}, \"results\": [{\"unescapedUrl\": \"https://a.example/\", \"titleNoFormatting\": \"T\"}]});"
+}
+}
+]
+},
+{
+"name": "an error with results",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "_({\"error\": {\"code\": 500, \"message\": \"No\"}, \"results\": [{\"unescapedUrl\": \"https://a.example/\", \"titleNoFormatting\": \"T\"}]});"
+}
+}
+]
+},
+{
+"name": "an empty question ''",
+"steps": [
+{
+"query": "",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "an empty question '   '",
+"steps": [
+{
+"query": "   ",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "an empty question '\\n\\t'",
+"steps": [
+{
+"query": "\n\t",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "HTTP 400, then well",
+"steps": [
+{
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"status": 400,
+"body": "Sorry"
+}
+},
+{
+"at": 1,
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-TWO\",\n  \"cselibVersion\": \"lib0456\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "HTTP 403, then well",
+"steps": [
+{
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"status": 403,
+"body": "Sorry"
+}
+},
+{
+"at": 1,
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-TWO\",\n  \"cselibVersion\": \"lib0456\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "HTTP 429, then well",
+"steps": [
+{
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"status": 429,
+"body": "Sorry"
+}
+},
+{
+"at": 1,
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-TWO\",\n  \"cselibVersion\": \"lib0456\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "HTTP 500, then well",
+"steps": [
+{
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"status": 500,
+"body": "Sorry"
+}
+},
+{
+"at": 1,
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-TWO\",\n  \"cselibVersion\": \"lib0456\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "HTTP 503, then well",
+"steps": [
+{
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"status": 503,
+"body": "Sorry"
+}
+},
+{
+"at": 1,
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-TWO\",\n  \"cselibVersion\": \"lib0456\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "no answer, then well with the same token",
+"steps": [
+{
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"down": true
+}
+},
+{
+"at": 1,
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-TWO\",\n  \"cselibVersion\": \"lib0456\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "no answer after what is no answer",
+"steps": [
+{
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "Sorry"
+}
+},
+{
+"at": 1,
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-TWO\",\n  \"cselibVersion\": \"lib0456\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "the script refused, down, without a token, then well",
+"steps": [
+{
+"query": "q",
+"script": {
+"status": 403,
+"body": "x"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+},
+{
+"at": 1,
+"query": "q",
+"script": {
+"down": true
+}
+},
+{
+"at": 2,
+"query": "q",
+"script": {
+"body": "a page"
+}
+},
+{
+"at": 3,
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+}
+}
+]
+},
+{
+"name": "a token that ran out",
+"steps": [
+{
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+},
+{
+"at": 1800,
+"query": "q",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-TWO\",\n  \"cselibVersion\": \"lib0456\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"status": 403,
+"body": "expired"
+}
+},
+{
+"at": 1801,
+"query": "q",
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "larger than 512 KiB",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://www.a.example/page\", \"titleNoFormatting\": \"A title\", \"contentNoFormatting\": \"Its words.\"}, {\"filler\": \"%FILL%\"}]});",
+"fill": 524288
+}
+}
+]
+},
+{
+"name": "nearly 512 KiB",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://www.a.example/page\", \"titleNoFormatting\": \"A title\", \"contentNoFormatting\": \"Its words.\"}, {\"filler\": \"%FILL%\"}]});",
+"fill": 523264
+}
+}
+]
+},
+{
+"name": "today's searches used up",
+"left": 2,
+"steps": [
+{
+"query": "one",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": []});"
+}
+},
+{
+"at": 1,
+"query": "two",
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+},
+{
+"at": 2,
+"query": "three"
+},
+{
+"at": 3,
+"query": "four"
+},
+{
+"at": 172800,
+"query": "five"
+}
+]
+},
+{
+"name": "another language, safe",
+"lang": "de",
+"safe": true,
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "a box's id with spaces around",
+"cx": "  other:box ",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "entities stay as they came",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://www.a.example/page\", \"titleNoFormatting\": \"Q&amp;A &#8212; &lt;b&gt; &nbsp;x\", \"contentNoFormatting\": \"Tom &amp; Jerry&#39;s &hellip;\"}]});"
+}
+}
+]
+},
+{
+"name": "other letters",
+"steps": [
+{
+"query": "Что такое тепловой насос?",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://пример.example/страница?q=б\", \"titleNoFormatting\": \"Тепловой насос — что это?\", \"contentNoFormatting\": \"Тепловой насос\\nпереносит  тепло.\"}, {\"unescapedUrl\": \"https://例え.example/ヒートポンプ\", \"titleNoFormatting\": \"ヒートポンプとは\", \"contentNoFormatting\": \"熱を　運ぶ。\"}, {\"unescapedUrl\": \"https://a.example/ar\", \"titleNoFormatting\": \"المضخة الحرارية\", \"contentNoFormatting\": \"تنقل الحرارة\"}, {\"unescapedUrl\": \"https://a.example/smile\", \"titleNoFormatting\": \"😀 Pumps 🇷🇴\", \"contentNoFormatting\": \"👩‍👩‍👧 é\"}]});"
+}
+}
+]
+},
+{
+"name": "a question with marks that are not seen",
+"steps": [
+{
+"query": "می‌خواهم ­‍ ﻿ 👩‍👧 \u0001 \\ \"it\"\t—　end",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "spaces of every kind",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://www.a.example/page\", \"titleNoFormatting\": \"   A   title\\n on two lines 　\", \"contentNoFormatting\": \"a b c  d e f g h　i​j\\u000b\\f k\\u001f l \"}]});"
+}
+}
+]
+},
+{
+"name": "a question with spaces around",
+"steps": [
+{
+"query": "  heat   pump  ",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "letters that are broken",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body64": "LypPX28qLwpfKHsiY3Vyc29yIjoge30sICJyZXN1bHRzIjogW3sidW5lc2NhcGVkVXJsIjogImh0dHBzOi8vd3d3LmEuZXhhbXBsZS9wYWdlIiwgInRpdGxlTm9Gb3JtYXR0aW5nIjogIkLkZCBBIGhhbGY6IOKCLiIsICJjb250ZW50Tm9Gb3JtYXR0aW5nIjogIngifV19KTs="
+}
+}
+]
+},
+{
+"name": "half a pair",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "_({\"results\": [{\"unescapedUrl\": \"https://a.example/\", \"titleNoFormatting\": \"a\\ud83d b\\ude00 \\ud83d\\ude00 \\\\ud83d \\u0041\", \"contentNoFormatting\": \"\\ud83dx\\ud83d\"}]});"
+}
+}
+]
+},
+{
+"name": "values that are no text",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "_({\"results\": [{\"unescapedUrl\": \"https://a.example/\", \"titleNoFormatting\": 7, \"contentNoFormatting\": null}, {\"unescapedUrl\": null}, {\"unescapedUrl\": \"https://b.example/\", \"titleNoFormatting\": true}, 7, null]});"
+}
+}
+]
+},
+{
+"name": "long texts",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://a.example/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/p/\", \"titleNoFormatting\": \"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\", \"contentNoFormatting\": \"word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word \"}, {\"unescapedUrl\": \"https://b.example/\", \"titleNoFormatting\": \"B\", \"contentNoFormatting\": \"жжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжж\"}]});"
+}
+}
+]
+},
+{
+"name": "a text longer than 4096 bytes is none",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://www.a.example/page\", \"titleNoFormatting\": \"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\", \"contentNoFormatting\": \"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\"}, {\"unescapedUrl\": \"https://b.example/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\", \"titleNoFormatting\": \"gone\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://c.example/\", \"titleNoFormatting\": \"C\", \"contentNoFormatting\": \"жжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжж\"}]});"
+}
+}
+]
+},
+{
+"name": "more than five, more than ten",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://s0.example/0\", \"titleNoFormatting\": \"Title 0\", \"contentNoFormatting\": \"Words 0.\"}, {\"unescapedUrl\": \"https://s1.example/1\", \"titleNoFormatting\": \"Title 1\", \"contentNoFormatting\": \"Words 1.\"}, {\"unescapedUrl\": \"https://s2.example/2\", \"titleNoFormatting\": \"Title 2\", \"contentNoFormatting\": \"Words 2.\"}, {\"unescapedUrl\": \"https://s3.example/3\", \"titleNoFormatting\": \"Title 3\", \"contentNoFormatting\": \"Words 3.\"}, {\"unescapedUrl\": \"https://s4.example/4\", \"titleNoFormatting\": \"Title 4\", \"contentNoFormatting\": \"Words 4.\"}, {\"unescapedUrl\": \"https://s5.example/5\", \"titleNoFormatting\": \"Title 5\", \"contentNoFormatting\": \"Words 5.\"}, {\"unescapedUrl\": \"https://s6.example/6\", \"titleNoFormatting\": \"Title 6\", \"contentNoFormatting\": \"Words 6.\"}, {\"unescapedUrl\": \"https://s7.example/7\", \"titleNoFormatting\": \"Title 7\", \"contentNoFormatting\": \"Words 7.\"}, {\"unescapedUrl\": \"https://s8.example/8\", \"titleNoFormatting\": \"Title 8\", \"contentNoFormatting\": \"Words 8.\"}, {\"unescapedUrl\": \"https://s9.example/9\", \"titleNoFormatting\": \"Title 9\", \"contentNoFormatting\": \"Words 9.\"}, {\"unescapedUrl\": \"https://s10.example/10\", \"titleNoFormatting\": \"Title 10\", \"contentNoFormatting\": \"Words 10.\"}, {\"unescapedUrl\": \"https://s11.example/11\", \"titleNoFormatting\": \"Title 11\", \"contentNoFormatting\": \"Words 11.\"}]});"
+}
+}
+]
+},
+{
+"name": "exactly five",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://s0.example/0\", \"titleNoFormatting\": \"Title 0\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://s1.example/1\", \"titleNoFormatting\": \"Title 1\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://s2.example/2\", \"titleNoFormatting\": \"Title 2\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://s3.example/3\", \"titleNoFormatting\": \"Title 3\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://s4.example/4\", \"titleNoFormatting\": \"Title 4\", \"contentNoFormatting\": \"Its words.\"}]});"
+}
+}
+]
+},
+{
+"name": "one page twice",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"http://a.example/x\", \"titleNoFormatting\": \"Short\", \"contentNoFormatting\": \"less\"}, {\"unescapedUrl\": \"https://b.example/\", \"titleNoFormatting\": \"B\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a.example/x\", \"titleNoFormatting\": \"The longer title\", \"contentNoFormatting\": \"the fuller words\"}]});"
+}
+}
+]
+},
+{
+"name": "nearly the same page",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://a.example/x\", \"titleNoFormatting\": \"A title\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://www.a.example/x\", \"titleNoFormatting\": \"A title\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a.example/x/\", \"titleNoFormatting\": \"A title\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a.example/x#part\", \"titleNoFormatting\": \"A title\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a.example/x?\", \"titleNoFormatting\": \"A title\", \"contentNoFormatting\": \"Its words.\"}]});"
+}
+}
+]
+},
+{
+"name": "with pictures",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://s0.example/\", \"titleNoFormatting\": \"T0\", \"contentNoFormatting\": \"Its words.\", \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://p.example/\"}}}, {\"unescapedUrl\": \"https://s1.example/\", \"titleNoFormatting\": \"T1\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://s2.example/\", \"titleNoFormatting\": \"T2\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://s3.example/\", \"titleNoFormatting\": \"T3\", \"contentNoFormatting\": \"Its words.\", \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://p.example/\"}}}, {\"unescapedUrl\": \"https://s4.example/\", \"titleNoFormatting\": \"T4\", \"contentNoFormatting\": \"Its words.\", \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://p.example/\"}}}, {\"unescapedUrl\": \"https://s5.example/\", \"titleNoFormatting\": \"T5\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://s6.example/\", \"titleNoFormatting\": \"T6\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://s7.example/\", \"titleNoFormatting\": \"T7\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://s8.example/\", \"titleNoFormatting\": \"T8\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://s9.example/\", \"titleNoFormatting\": \"T9\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://s10.example/\", \"titleNoFormatting\": \"T10\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://s11.example/\", \"titleNoFormatting\": \"T11\", \"contentNoFormatting\": \"Its words.\", \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://p.example/\"}}}]});"
+}
+}
+]
+},
+{
+"name": "ten with pictures",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://p.example/\", \"titleNoFormatting\": \"P\", \"contentNoFormatting\": \"Its words.\", \"richSnippet\": {\"cseThumbnail\": {\"src\": \"x\"}}}, {\"unescapedUrl\": \"https://plain.example/\", \"titleNoFormatting\": \"Plain\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://p0.example/\", \"titleNoFormatting\": \"P0\", \"contentNoFormatting\": \"Its words.\", \"richSnippet\": {\"cseThumbnail\": {\"src\": \"x\"}}}, {\"unescapedUrl\": \"https://p1.example/\", \"titleNoFormatting\": \"P1\", \"contentNoFormatting\": \"Its words.\", \"richSnippet\": {\"cseThumbnail\": {\"src\": \"x\"}}}, {\"unescapedUrl\": \"https://p2.example/\", \"titleNoFormatting\": \"P2\", \"contentNoFormatting\": \"Its words.\", \"richSnippet\": {\"cseThumbnail\": {\"src\": \"x\"}}}, {\"unescapedUrl\": \"https://p3.example/\", \"titleNoFormatting\": \"P3\", \"contentNoFormatting\": \"Its words.\", \"richSnippet\": {\"cseThumbnail\": {\"src\": \"x\"}}}, {\"unescapedUrl\": \"https://p4.example/\", \"titleNoFormatting\": \"P4\", \"contentNoFormatting\": \"Its words.\", \"richSnippet\": {\"cseThumbnail\": {\"src\": \"x\"}}}, {\"unescapedUrl\": \"https://p5.example/\", \"titleNoFormatting\": \"P5\", \"contentNoFormatting\": \"Its words.\", \"richSnippet\": {\"cseThumbnail\": {\"src\": \"x\"}}}, {\"unescapedUrl\": \"https://p6.example/\", \"titleNoFormatting\": \"P6\", \"contentNoFormatting\": \"Its words.\", \"richSnippet\": {\"cseThumbnail\": {\"src\": \"x\"}}}, {\"unescapedUrl\": \"https://p7.example/\", \"titleNoFormatting\": \"P7\", \"contentNoFormatting\": \"Its words.\", \"richSnippet\": {\"cseThumbnail\": {\"src\": \"x\"}}}, {\"unescapedUrl\": \"https://p8.example/\", \"titleNoFormatting\": \"P8\", \"contentNoFormatting\": \"Its words.\", \"richSnippet\": {\"cseThumbnail\": {\"src\": \"x\"}}}, {\"unescapedUrl\": \"https://p9.example/\", \"titleNoFormatting\": \"P9\", \"contentNoFormatting\": \"Its words.\", \"richSnippet\": {\"cseThumbnail\": {\"src\": \"x\"}}}]});"
+}
+}
+]
+},
+{
+"name": "longer than the message",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://s0.example/\", \"titleNoFormatting\": \"T0\", \"contentNoFormatting\": \"wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww\"}, {\"unescapedUrl\": \"https://s1.example/\", \"titleNoFormatting\": \"T1\", \"contentNoFormatting\": \"wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww\"}, {\"unescapedUrl\": \"https://s2.example/\", \"titleNoFormatting\": \"T2\", \"contentNoFormatting\": \"wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww\"}]});"
+}
+}
+]
+},
+{
+"name": "a letter that is none",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://www.a.example/page\", \"titleNoFormatting\": \"a\\u0000b\", \"contentNoFormatting\": \"Its words.\"}]});"
+}
+}
+]
+},
+{
+"name": "a code point that is nobody's",
+"steps": [
+{
+"query": "a͸b",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\n  \"cursor\": {\"currentPageIndex\": 0, \"estimatedResultCount\": \"2\"},\n  \"results\": [\n    {\"unescapedUrl\": \"https://wiki.example.org/Heat_pump\", \"titleNoFormatting\": \"Heat pump - Example Wiki\",\n     \"contentNoFormatting\": \"A heat pump moves heat\\nfrom a cold place to a warm one.\",\n     \"richSnippet\": {\"cseThumbnail\": {\"src\": \"https://img.example.org/t.jpg\"}}},\n    {\"titleNoFormatting\": \"no address: left out\"},\n    {\"unescapedUrl\": \"https://energy.example.gov/heat-pumps?x=1&y=2\", \"titleNoFormatting\": \"Heat pumps & you\",\n     \"contentNoFormatting\": \"How they work.\"}\n  ]\n});\n"
+}
+}
+]
+},
+{
+"name": "a number with an end of its own",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "_({\"results\": [{\"unescapedUrl\": \"https://a.example/\", \"titleNoFormatting\": 1.50}]});"
+}
+}
+]
+},
+{
+"name": "whose page it is, 1",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://www.a.example:8443/x\", \"titleNoFormatting\": \"T0\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://me:pw@b.example/x\", \"titleNoFormatting\": \"T1\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"http://www.www.example\", \"titleNoFormatting\": \"T2\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://WWW.A.example/\", \"titleNoFormatting\": \"T3\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"HTTPS://Www.b.example/\", \"titleNoFormatting\": \"T4\", \"contentNoFormatting\": \"Its words.\"}]});"
+}
+}
+]
+},
+{
+"name": "whose page it is, 2",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"//c.example/x\", \"titleNoFormatting\": \"T5\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"d.example/x\", \"titleNoFormatting\": \"T6\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"/only/a/path\", \"titleNoFormatting\": \"T7\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"mailto:me@e.example\", \"titleNoFormatting\": \"T8\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https:///nohost\", \"titleNoFormatting\": \"T9\", \"contentNoFormatting\": \"Its words.\"}]});"
+}
+}
+]
+},
+{
+"name": "whose page it is, 3",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://[2001:db8::1]:80/x\", \"titleNoFormatting\": \"T10\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a.example/100%-wool\", \"titleNoFormatting\": \"T11\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a.example/ok%20x?bad=%zz\", \"titleNoFormatting\": \"T12\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a.example/#50%\", \"titleNoFormatting\": \"T13\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a.example/a b\", \"titleNoFormatting\": \"T14\", \"contentNoFormatting\": \"Its words.\"}]});"
+}
+}
+]
+},
+{
+"name": "whose page it is, 4",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://a b.example/\", \"titleNoFormatting\": \"T15\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a.example:port/\", \"titleNoFormatting\": \"T16\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a.example:/\", \"titleNoFormatting\": \"T17\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a.example\\\\x/\", \"titleNoFormatting\": \"T18\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"a:b:c\", \"titleNoFormatting\": \"T19\", \"contentNoFormatting\": \"Its words.\"}]});"
+}
+}
+]
+},
+{
+"name": "whose page it is, 5",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"1a:b\", \"titleNoFormatting\": \"T20\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \":x\", \"titleNoFormatting\": \"T21\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a%41.example/\", \"titleNoFormatting\": \"T22\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a%c3%a9.example/\", \"titleNoFormatting\": \"T23\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a.example?x=/y@z\", \"titleNoFormatting\": \"T24\", \"contentNoFormatting\": \"Its words.\"}]});"
+}
+}
+]
+},
+{
+"name": "whose page it is, 6",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://a@b@c.example/\", \"titleNoFormatting\": \"T25\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a.example/\", \"titleNoFormatting\": \"T26\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a.example/ü\", \"titleNoFormatting\": \"T27\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://[::1/\", \"titleNoFormatting\": \"T28\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://::1/\", \"titleNoFormatting\": \"T29\", \"contentNoFormatting\": \"Its words.\"}]});"
+}
+}
+]
+},
+{
+"name": "whose page it is, 7",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://a\\\"b.example/\", \"titleNoFormatting\": \"T30\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a<b>.example/\", \"titleNoFormatting\": \"T31\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a|b.example/\", \"titleNoFormatting\": \"T32\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a^b.example/\", \"titleNoFormatting\": \"T33\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://m e@a.example/\", \"titleNoFormatting\": \"T34\", \"contentNoFormatting\": \"Its words.\"}]});"
+}
+}
+]
+},
+{
+"name": "whose page it is, 8",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"x y/z:1\", \"titleNoFormatting\": \"T35\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"?a:b\", \"titleNoFormatting\": \"T36\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"#\", \"titleNoFormatting\": \"T37\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"*\", \"titleNoFormatting\": \"T38\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://a.example:80:90/\", \"titleNoFormatting\": \"T39\", \"contentNoFormatting\": \"Its words.\"}]});"
+}
+}
+]
+},
+{
+"name": "whose page it is, 9",
+"steps": [
+{
+"query": "heat pump",
+"script": {
+"body": "(function(opts_){ /* a search box's script, invented values */ })({\n  \"cx\": \"partner-pub-0000000000000000:test\",\n  \"cse_token\": \"TOKEN-ONE\",\n  \"cselibVersion\": \"lib0123\",\n  \"exp\": [\"cc\", \"apo\"],\n  \"language\": \"en\"\n});\n"
+},
+"answer": {
+"body": "/*O_o*/\n_({\"cursor\": {}, \"results\": [{\"unescapedUrl\": \"https://[fe80::1%25en0]/\", \"titleNoFormatting\": \"T40\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://[::1]x/\", \"titleNoFormatting\": \"T41\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"http+x.y-z://q.example/\", \"titleNoFormatting\": \"T42\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"h_t://q.example/\", \"titleNoFormatting\": \"T43\", \"contentNoFormatting\": \"Its words.\"}, {\"unescapedUrl\": \"https://user%zz@a.example/\", \"titleNoFormatting\": \"T44\", \"contentNoFormatting\": \"Its words.\"}]});"
+}
+}
+]
+}
+]

@@ -9,12 +9,14 @@ pages it finds is opened.
 
 | Written by hand | What |
 |---|---|
-| `search/` | what it does, plain C++ with its tests: `Cse` is the box, `Ranked` the order of the results, `Search` the questions |
+| `search/` | what it does, plain C++ with its tests: `Cse` is the box, `Ranked` the order of the results, `Words` what her model is given, `Search` the questions |
 | `system/search/package.art` | the model |
 | `apps/SearchPlugin/impl/` | the process: messages in, messages out |
 | `apps/SearchView/impl/`, `qml/` | the page: whether it works, and the settings. Nina Live has no card for it, and neither has the car |
 | `nina/` | her tool `web_search`, a read, and her part of the prompt |
 | `tests/service_test.cc` | the process over TIPC, with a stand-in of Google's box (`search/Box.h`) |
+| `parity/` | this port and Nina Live's own search over the same inputs |
+| `packaging/`, `.github/workflows/release.yml` | the package for each machine, made on a tag |
 
 ```sh
 scripts/bazel test --lockfile_mode=error //...
@@ -26,19 +28,32 @@ python3 tests/controls.py        # by hand: each fault put in must make a test f
 ## As at home
 
 Her tool's name, its one argument `query` and when she may use it; the five first results, each with its title, the page's words, its
-site and its address (which she never says); one page once, their order; the answer from them in a few sentences; 150 searches a day,
+site and its address (which she never says), in Live's own words; one page once, their order; 150 searches a day,
 20 seconds for one; the settings `lang`, `safe` and `cx` (another programmable search engine).
+
+`//parity:parity_test` holds this to Live's search: what her model is given and what Google is asked, byte for byte, over the cases in
+`parity/cases.json`. What Live gives is recorded; to record it anew, with checkouts of nina-live and nina-search-plugin and Go:
+
+```sh
+python3 parity/cases.py NINA-SEARCH-PLUGIN > parity/cases.json
+parity/run.sh NINA-LIVE NINA-SEARCH-PLUGIN > parity/expected.json
+```
 
 ## Other than at home
 
-- **Two calls.** Nothing in a plugin's process waits for the network, and Nina waits 3 seconds for a plugin at most. So the first call
-  sends the question and says `SEARCH_ASKING`, and the same call again has what came. An answer is given once, and one that nobody
-  fetches in two minutes is dropped.
+- `parity/differences.json` has each case where the text differs, with its reason. The one that could be met: the text ends at 8000
+  bytes, and a result whose line does not fit is left out whole. Live has no such end.
+- The tool's answer is `{"phase": "SEARCH_FOUND", "text": Live's text}` with the status `ok`, a failure `SEARCH_FAILED` with Live's sentence.
+  Live has the text alone, with the status `done` or `error`.
+- Nothing in a plugin's process waits for the network. The first call sends the question and says `SEARCH_ASKING`, and Nina's core asks
+  the same again until the answer is there, 21 seconds at most (`again:` in `nina/tools.yaml`): her model calls once. **It needs a Nina that
+  reads form 3 of a plugin's tools**; an older one refuses the plugin and says so. An answer that nobody fetches in two minutes is dropped.
+- A redirect to another host is not followed.
 - Google's box is the one engine, so there is no setting `engines`. Live can also ask a SearXNG server and Gemini's own Google search
   when they are set up; those are Nina's and no plugin's, and not here.
 - Live's core refuses the call when the person asked for nothing. The car's has no such check on a plugin's read: her tool's words
   alone say it.
-- A question is at most 403 bytes, a page's words 603. An address longer than 503 bytes is left out.
+- A question is at most 403 bytes.
 
 ## What leaves the car
 
@@ -49,6 +64,11 @@ question is in no log of this process and in no file. The log has why a search f
 
 `apps/*/lib`, `main`, `library`, `proto/` and `config/` are generated. After a change of the model, put this folder at `plugins/search`
 in a checkout of ivx-hmi with `system/ivx_plugin` linked to `plugins/common/system/ivx_plugin`, and run `plugins/generate plugins/search`.
+
+## A release
+
+A tag `vX.Y.Z`, `plugin.yaml`'s version, makes a GitHub Release with an unsigned package for each machine. By hand, for one machine:
+`packaging/package.sh`. The pins (the SDK's tag and sums, ivx-hmi's commit) are in the workflow; ivx-hmi's is `MODULE.bazel`'s too.
 
 ## Licence
 

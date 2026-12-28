@@ -13,16 +13,9 @@ enum SearchPhase {
     SearchPhase_SEARCH_FAILED = 3;
 }
 
-message SearchResult {
-    string title = 1;
-    string content = 2;
-    string site = 3;
-    string page = 4;
-}
-
 message SearchResults {
     SearchPhase phase = 1;
-    repeated SearchResult results = 2;
+    string text = 2;
 }
 
 message SearchAsk {
