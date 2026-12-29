@@ -4,6 +4,7 @@
 #   packaging/package.sh SDK-SETUP-SCRIPT SOURCE IVX-HMI BUILD PLUGIN VERSION RPM-ARCH MACHINE NEEDS OUT
 # All folders whole paths. Unsigned: the listing that a car believes is made and signed apart.
 set -eu
+umask 022   # a folder that a group may write is refused by the car
 setup=$1 src=$2 hmi=$3 build=$4 plugin=$5 version=$6 arch=$7 machine=$8 needs=$9
 shift 9
 out=$1
