@@ -1,8 +1,9 @@
 name: search
 id: 30                     # ivx manifests/addresses.yaml
-version: 0.1.0
+version: 0.1.1
 category: services/information
 description: Nina's web search, with no key, by Google's programmable search box
+avatar: avatar.webp
 targets: [ivx]
 needs: [ivx-view/2]
 hosts: [cse.google.com]    # the one it asks, of all it finds: it opens none of the pages

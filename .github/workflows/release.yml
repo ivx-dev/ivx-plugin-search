@@ -14,7 +14,7 @@ env:
   PLUGIN: search
   NEEDS: ca-certificates                                    # it asks Google over TLS
   IVX_SDK_TAG: lock-5c74e3363155                            # a release of ivx-dev/ivx-sdk
-  IVX_HMI_COMMIT: 001466fc9a76bfb9b8f86421512ab9590fc61d7e  # MODULE.bazel's: ivx-hmi has no tags
+  IVX_HMI_COMMIT: b45169d8c77f8b9cb15127277816bc2cf5b624db  # MODULE.bazel's: ivx-hmi has no tags
 jobs:
   release:
     runs-on: ubuntu-24.04

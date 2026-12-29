@@ -12,8 +12,14 @@ bazel_dep(name = "nlohmann_json", version = "3.12.0.bcr.1")  # reads the search 
 bazel_dep(name = "ivx_hmi", version = "0.0.0")
 git_override(
     module_name = "ivx_hmi",
-    commit = "001466fc9a76bfb9b8f86421512ab9590fc61d7e",
+    commit = "b45169d8c77f8b9cb15127277816bc2cf5b624db",   # screen, below, moves with it
     remote = "https://github.com/ivx-dev/ivx-hmi.git",
+)
+git_override(
+    module_name = "screen",
+    commit = "b45169d8c77f8b9cb15127277816bc2cf5b624db",
+    remote = "https://github.com/ivx-dev/ivx-hmi.git",
+    strip_prefix = "plugins/screen",
 )
 
 # Bazel ignores the overrides of a dependency: these are ivx-hmi's own at that commit, and move with it.
