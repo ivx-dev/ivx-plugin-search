@@ -35,7 +35,9 @@ cc_test(
     size = "small",
     copts = COPTS,
     srcs = ["ranked_test.cpp"],
-    deps = [":search"],
+    args = ["$(rootpath testdata/searxng-order.json)"],
+    data = ["testdata/searxng-order.json"],
+    deps = [":search", "@nlohmann_json//:json"],
 )
 
 # The questions, with the real reader (plugins/common/net/Get.h) and a stand-in of the box on this machine.

@@ -2,8 +2,13 @@
 // One result for a page, and their order. The cases are nina-search-plugin's (search_test.go), worked by hand and invented.
 #include "Ranked.h"
 
+#include <algorithm>
 #include <cmath>
 #include <cstdio>
+#include <fstream>
+#include <map>
+
+#include <nlohmann/json.hpp>
 
 using namespace ivx::search;
 namespace {
@@ -40,10 +45,41 @@ void together() {
     for (int i = 1; i <= 9; ++i) many.push_back({"p" + std::to_string(i), "p" + std::to_string(i), "", "x"});
     CHECK(titles(ranked({{"e", many}})) == "p0|p1|p2|p3|p4|p5|p6|p7|p8|a|p9");
 }
+// SearXNG's own answers (testdata/searxng-order.json, nina-search-plugin's, their questions, sites and titles invented here; each result with the
+// services that found it and its places in their lists). The same lists given to ranked() come out in SearXNG's order.
+void asSearXNG(const char* file) {
+    std::ifstream in(file);
+    const auto cases = nlohmann::json::parse(in, nullptr, false);
+    CHECK(cases.is_array() && cases.size() == 7);
+    if (!cases.is_array()) return;
+    for (const auto& c : cases) {
+        std::map<std::string, std::vector<std::pair<int, Result>>> per;  // each service's own list, as it answered
+        for (const auto& r : c["results"]) {
+            Result one{r["url"], r["title"], ""};
+            if (r["thumbnail"].get<bool>()) one.thumbnail = "x";
+            for (size_t i = 0; i < r["engines"].size(); ++i) per[r["engines"][i]].push_back({r["positions"][i].get<int>(), one});
+        }
+        std::vector<std::pair<std::string, std::vector<Result>>> found;
+        for (auto& [engine, placed] : per) {
+            std::sort(placed.begin(), placed.end(), [](const auto& a, const auto& b) { return a.first < b.first; });
+            std::vector<Result> list;
+            for (const auto& [_, r] : placed) list.push_back(r);
+            found.push_back({engine, list});
+        }
+        std::string want, have;
+        for (const auto& r : c["results"]) want += r["url"].get<std::string>() + "\n";
+        for (const auto& r : ranked(found)) have += r.url + "\n";
+        if (have != want) std::printf("%s: the order\n got  %s\n want %s\n", c["query"].get<std::string>().c_str(), have.c_str(), want.c_str());
+        CHECK(have == want);
+    }
+}
 }  // namespace
 
-int main() {
+int main(int argc, char** argv) {
+    CHECK(argc == 2);
+    if (argc != 2) return 1;
     merged();
     together();
+    asSearXNG(argv[1]);
     return failed ? 1 : 0;
 }
