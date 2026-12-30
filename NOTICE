@@ -12,5 +12,5 @@ It is a port to C++ of Nina Live's web search, and so carries its licence:
 
 system/, apps/*/lib, apps/*/main, apps/*/library, proto/ and config/ are made by ivx-hmi's plugin generator and Theia's
 (github.com/ivx-dev/ivx-hmi, github.com/perotheia/theia), scripts/bazel and .bazelrc are ivx-hmi's: Apache-2.0.
-packaging/ and .github/workflows/release.yml are after ivx-skills' templates (github.com/ivx-dev/ivx-skills), Apache-2.0.
+packaging/ is after ivx-skills' templates (github.com/ivx-dev/ivx-skills), Apache-2.0.
 nlohmann/json is linked in (MIT, Copyright (c) 2013-2025 Niels Lohmann).

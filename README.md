@@ -16,7 +16,7 @@ pages it finds is opened.
 | `nina/` | her tool `web_search`, a read, and her part of the prompt |
 | `tests/service_test.cc` | the process over TIPC, with a stand-in of Google's box (`search/Box.h`) |
 | `parity/` | this port and Nina Live's own search over the same inputs |
-| `packaging/`, `.github/workflows/release.yml` | the package for each machine, made on a tag |
+| `packaging/` | the package for each machine |
 
 ```sh
 scripts/bazel test --lockfile_mode=error //...
@@ -65,10 +65,21 @@ question is in no log of this process and in no file. The log has why a search f
 `apps/*/lib`, `main`, `library`, `proto/` and `config/` are generated. After a change of the model, put this folder at `plugins/search`
 in a checkout of ivx-hmi with `system/ivx_plugin` linked to `plugins/common/system/ivx_plugin`, and run `plugins/generate plugins/search`.
 
-## A release
+## Its package
 
-A tag `vX.Y.Z`, `plugin.yaml`'s version, makes a GitHub Release with an unsigned package for each machine. By hand, for one machine:
-`packaging/package.sh`. The pins (the SDK's tag and sums, ivx-hmi's commit) are in the workflow; ivx-hmi's is `MODULE.bazel`'s too.
+This repository holds the source. A fleet builds the plugin itself and publishes it to its own depot, the store on its ground station
+from which its cars take plugins: [theia-depot, `docs/depot.md`](https://github.com/perotheia/theia-depot/blob/main/docs/depot.md).
+
+`packaging/package.sh` builds and packs it for one machine, with the [ivx-sdk](https://github.com/ivx-dev/ivx-sdk) that belongs to the
+car's software and a checkout of ivx-hmi at the commit that `MODULE.bazel` names. All folders are whole paths:
+
+```sh
+packaging/package.sh SDK/environment-setup-corei7-64-agl-linux "$PWD" /path/to/ivx-hmi /path/to/build \
+    search VERSION corei7_64 x86_64 "ca-certificates" /path/to/out
+```
+
+That is for the emulator. For the Raspberry Pi 4 it is `environment-setup-aarch64-agl-linux` and `aarch64 aarch64`. `VERSION` is
+`plugin.yaml`'s, and the process says the same. What comes out is not signed: the fleet's release key signs it when it is published.
 
 ## Licence
 
