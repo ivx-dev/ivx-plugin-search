@@ -1,6 +1,6 @@
 name: search
 id: 30                     # ivx manifests/addresses.yaml
-version: 0.1.1
+version: 0.1.2
 category: services/information
 description: Nina's web search, with no key, by Google's programmable search box
 avatar: avatar.webp
