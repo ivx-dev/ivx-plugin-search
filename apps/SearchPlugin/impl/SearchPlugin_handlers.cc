@@ -132,7 +132,7 @@ void SearchPlugin::init(SearchPluginState& s) {
     s.get = std::make_unique<ivx::net::Get>(UserAgent, std::vector<std::string>{from.substr(from.find("://") + 3)}, tls ? "https" : "http");
     // Whoever begins to listen is told what is: a change while it joined was told to nobody.
     pg_watch<SearchState>([this] { rt::post_info(*this, "listeners"); });
-    const ivx::plugin::Identity me{tipc_instance(), "search", s.start, "0.1.1", ivx::plugin::Model};
+    const ivx::plugin::Identity me{tipc_instance(), "search", s.start, "0.1.2", ivx::plugin::Model};
     s.core = std::make_unique<ivx::plugin::Attach>(ivx::plugin::Peer::Core, me);
     s.nina = std::make_unique<ivx::plugin::Attach>(ivx::plugin::Peer::Nina, me);
 }
