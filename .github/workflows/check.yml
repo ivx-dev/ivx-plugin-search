@@ -1,0 +1,16 @@
+name: Check
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    uses: ivx-dev/ivx-hmi/.github/workflows/plugin.yml@cac147813332f2e9fc5d603cb24692463f94d303  # PIN_IVX_HMI: the check itself, and what the plugin is built with
+    with:
+      plugins: search
+      skipped: |
+        `tests/controls.py`: by hand, it puts a fault in and builds for each rule
+        `parity/run.sh`: what Nina Live's search gives is recorded in `parity/expected.json`, and recorded anew by hand

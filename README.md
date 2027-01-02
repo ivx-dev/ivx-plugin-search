@@ -23,6 +23,8 @@ scripts/bazel test --lockfile_mode=error //...
 python3 tests/controls.py        # by hand: each fault put in must make a test fail
 ```
 
+On every push and pull request GitHub runs `//...` against one commit of ivx-hmi, `plugin.yaml`, what Nina reads, and whether the generated files are as made ([the check](.github/workflows/check.yml); each run's summary names what did not run).
+
 `IVX_SEARCH_FROM=http://127.0.0.1:PORT` puts a test's own server in Google's place, and the log says so.
 
 ## As at home
